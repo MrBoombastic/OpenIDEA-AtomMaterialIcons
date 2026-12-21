@@ -25,7 +25,16 @@ for (const [id, definition] of Object.entries(definitions)) {
     assert.ok(existsSync(new URL(path, root)), path);
   }
 }
-const patterns = theme.patterns.map(rule => ({ ...rule, regex: new RegExp(rule.pattern, rule.ignoreCase ? 'i' : '') }));
+// Groups on with default settings: a group a choice owns is on while the choice's default option lists it.
+const owned = new Map();
+for (const choice of theme.choices ?? []) {
+  for (const option of choice.options) for (const group of option.groups ?? []) {
+    owned.set(group, (owned.get(group) ?? false) || option.id === choice.default);
+  }
+}
+const active = new Set((theme.groups ?? []).filter(group => owned.get(group.id) ?? group.enabled).map(group => group.id));
+const patterns = theme.patterns.filter(rule => !rule.group || active.has(rule.group))
+  .map(rule => ({ ...rule, regex: new RegExp(rule.pattern, rule.ignoreCase ? 'i' : '') }));
 for (const rule of patterns) {
   assert.ok(definitions[rule.icon]);
   if (rule.openIcon) assert.ok(definitions[rule.openIcon]);
@@ -57,10 +66,17 @@ for (const [name, expected] of Object.entries({
   'README.md': 'readme', 'package.json': 'npm', 'Dockerfile': 'docker',
   '.gitignore': 'gitignore', 'unknown.zzznotanextension': 'file',
   '+page.svelte': 'svelte', 'counter.svelte.ts': 'svelte', 'svelte.config.js': 'svelte_config',
+  // Icon packs: Angular (not AngularJS) and the default CSS icon unless the user picks otherwise.
+  'app.component.ts': 'angular2component', 'style.css': 'css', 'user.test.js': 'testjs', 'page.tsx': 'next-page',
 })) assert.equal(resolve(name), expected, name);
 assert.equal(theme.folderNames['.github'], 'folder__github');
 assert.equal(theme.folderNames['node_modules'], 'folder__node');
 assert.equal(definitions.readme.dark, 'icons/files/readme_dark.svg');
+for (const role of ['folder-source', 'folder-test', 'package', 'module']) assert.ok(theme.roleFolderNames.includes(role), role);
+assert.equal(theme.choices.find(choice => choice.id === 'folder-color').options[0].folder, undefined);
+for (const [group, pattern] of [['angularjs', /component/], ['css-alt', /css/]]) {
+  assert.ok(!active.has(group) && theme.patterns.some(rule => rule.group === group && pattern.test(rule.pattern)), group);
+}
 const src = patterns.find(rule => rule.target === 'folder' && rule.regex.test('src'));
 assert.equal(src.icon, 'folder__src');
 assert.equal(src.openIcon, 'folder_open__src');

@@ -36,6 +36,56 @@ const ROOT_ONLY = /^(xmlns(:\w+)?|width|height|viewBox|version|id|x|y|xml:space|
 // IntelliJ's grey for monochrome icons; OpenIDEA recolours icons drawn only in it to match the theme.
 const DEFAULT_FILL = '#6C707E';
 
+// Atom Material's icon packs (`iconPack` in icon_associations.xml) become theme groups, on by default as in
+// AtomSettingsConfig. `path` packs also have folder rules the plugin's code matches (rules/path-icons.json).
+export const ICON_PACKS = {
+  TESTS: { id: 'tests', name: 'Test files', icon: 'testjs', path: true },
+  NEST: { id: 'nest', name: 'NestJS', icon: 'nest' },
+  NEXTJS: { id: 'nextjs', name: 'Next.js', icon: 'nextjs' },
+  RAILS: { id: 'rails', name: 'Rails', icon: 'rails' },
+  REDUX: { id: 'redux', name: 'Redux', icon: 'redux-store', path: true },
+  NGRX: { id: 'ngrx', name: 'NgRx', icon: 'ngrx-state', path: true },
+  RECOIL: { id: 'recoil', name: 'Recoil', icon: 'recoil', path: true },
+  // Owned by choices below: they compete for the same files, so the user picks one.
+  ANGULAR2: { id: 'angular', name: 'Angular', icon: 'angular2' },
+  ANGULAR: { id: 'angularjs', name: 'AngularJS', icon: 'angularjs' },
+  CSS: { id: 'css-alt', name: 'CSS, alternative', icon: 'css2' },
+};
+
+// OpenIDEA folder roles whose folders also get Atom Material's named folder icons (`roleFolderNames`).
+// Listed: the roles the theme overrides, so a role folder with no named icon keeps an Atom role icon, and roles
+// whose folders nearly always have a named icon (`resources`, `.github`). Gradle and Maven projects and modules,
+// named after the project, keep their IDE icons.
+const NAMED_ROLES = new Set(['folder-test-resources', 'folder-github']);
+const FOLDER_ROLES = [
+  'folder-source', 'folder-test', 'folder-resources', 'folder-test-resources', 'folder-generated-source',
+  'folder-generated-test', 'folder-excluded', 'folder-compiled', 'folder-javadoc', 'folder-library', 'folder-github',
+  'package', 'module', 'gradle-project', 'gradle-module', 'maven-project', 'maven-module',
+];
+
+// Atom Material's tree arrow styles (its "Arrows Style" setting), from assets/icons/ui. Default keeps the IDE chevrons.
+const ARROW_STYLES = [
+  ['material', 'Material', 'arrow-material'],
+  ['darcula', 'Darcula', 'arrow-triangle'],
+  ['plus-minus', 'Plus-Minus', 'arrow-plusminus'],
+  ['arrows', 'Arrows', 'arrow-arrow'],
+];
+
+// Colours for the generic folder. Atom Material draws it in the accent colour (`data-themed`), the default here too.
+const FOLDER_COLORS = [
+  ['blue-grey', 'Blue grey', '#90A4AE'],
+  ['blue', 'Blue', '#42A5F5'],
+  ['teal', 'Teal', '#26A69A'],
+  ['green', 'Green', '#66BB6A'],
+  ['amber', 'Amber', '#FFCA28'],
+  ['orange', 'Orange', '#FF7043'],
+  ['red', 'Red', '#EF5350'],
+  ['purple', 'Purple', '#AB47BC'],
+];
+
+// A file rule's icon pack, as a theme group id ('' outside any pack).
+const packOf = rule => (rule.iconPack ? ICON_PACKS[rule.iconPack]?.id ?? '' : '');
+
 // OpenIDEA rejects these profile/spacing/rendering attributes; geometry and colours stay intact.
 // Paint set on the root <svg> (or left to SVG's default black) would be lost, so it moves to a wrapping <g>.
 export function cleanSvg(data) {
@@ -196,7 +246,9 @@ export function pathIconRules(rules, sourceIds, unsupported) {
     const original = PATTERN_FIXES[rule.pattern] ?? rule.pattern;
     const dynamic = Object.hasOwn(unsupported, original);
     const pattern = dynamic ? (PATH_RULE_FIXES[original] ?? original) : original;
-    all.push({ order, priority: Number(rule.priority || 0), original, pattern, icon: dynamic ? iconId : '' });
+    // The plugin's settings can turn off the packs with folder rules; rules of other packs stay on there.
+    const pack = rule.iconPack && ICON_PACKS[rule.iconPack]?.path ? packOf(rule) : '';
+    all.push({ order, priority: Number(rule.priority || 0), original, pattern, icon: dynamic ? iconId : '', pack });
   }
   const dynamic = all.filter(rule => rule.icon);
   assert.equal(new Set(dynamic.map(rule => rule.original)).size, Object.keys(unsupported).length,
@@ -219,7 +271,8 @@ export function pathIconRules(rules, sourceIds, unsupported) {
   const globs = [`**/*.{${[...extensions].sort().join(',')}}`, ...[...names].sort().map(name => `**/${name}`)];
   return {
     globs,
-    rules: listed.map(rule => [rule.priority, rule.pattern, rule.icon]),
+    rules: listed.map(rule => [rule.priority, rule.pattern, rule.icon, rule.pack]),
+    packs: [...new Set(listed.map(rule => rule.pack).filter(Boolean))].sort(),
     icons: [...new Set(dynamic.map(rule => rule.icon))].sort(),
   };
 }
@@ -239,6 +292,52 @@ function writeFileIcons(icons, definitions) {
   const stop = manifest.indexOf(end);
   assert.ok(start >= 0 && stop > start, 'plugin.toml must contain the generated fileIcons markers');
   writeFileSync(manifestPath, manifest.slice(0, start) + begin + entries.join('\n') + '\n' + end + manifest.slice(stop + end.length));
+}
+
+// Writes a generated SVG and registers it as an icon definition.
+function addIcon(definitions, iconId, destination, svg) {
+  assert.match(iconId, /^[a-z0-9][a-z0-9._-]{0,63}$/);
+  mkdirSync(dirname(resolve(root, destination)), { recursive: true });
+  writeFileSync(resolve(root, destination), svg);
+  definitions[iconId] = destination;
+}
+
+// "Arrows style": Atom Material's tree arrows replace the expand/collapse chevrons, in the accent colour.
+function arrowChoice(archive, definitions, overrides) {
+  const options = [{ id: 'default', name: 'Default', icon: overrides['chevron-right'] }];
+  for (const [id, name, stem] of ARROW_STYLES) {
+    const choiceOverrides = {};
+    for (const [chevron, direction] of [['chevron-right', 'right'], ['chevron-down', 'down']]) {
+      const data = archive[`assets/icons/ui/${stem}-${direction}.svg`];
+      assert.ok(data, `${stem}-${direction}.svg`);
+      // The colour moves from the root to a group; `data-themed` there makes it follow the accent colour.
+      const svg = cleanSvg(data).replace(/<g fill="([^"]+)">/, '<g fill="$1" data-themed="true">');
+      assert.match(svg, /data-themed/);
+      const iconId = `arrow__${id}-${direction}`;
+      addIcon(definitions, iconId, `icons/ui/arrows/${id}-${direction}.svg`, svg);
+      choiceOverrides[chevron] = iconId;
+    }
+    options.push({ id, name, icon: choiceOverrides['chevron-right'], overrides: choiceOverrides });
+  }
+  return { id: 'arrows', name: 'Arrows style', default: 'default', options };
+}
+
+// "Folder colour": the generic folder in the accent colour (Atom Material's look) or in a fixed colour.
+function folderColorChoice(archive, definitions) {
+  const recolor = (data, color) => {
+    const svg = Buffer.from(data).toString('utf8');
+    assert.match(svg, /fill="#78909c" d="[^"]*" data-themed="true"/i);
+    return svg.replace(/fill="#78909c"/i, `fill="${color}"`).replace(' data-themed="true"', '');
+  };
+  const options = [{ id: 'accent', name: 'Accent', icon: 'folder__folder' }];
+  for (const [id, name, color] of FOLDER_COLORS) {
+    addIcon(definitions, `folder-color__${id}`, `icons/folders-color/${id}.svg`, recolor(archive['assets/icons/folders/folder.svg'], color));
+    addIcon(definitions, `folder-color__${id}-open`, `icons/folders-color/${id}-open.svg`,
+      recolor(archive['assets/icons/foldersOpen/folder.svg'], color));
+    options.push({ id, name, icon: `folder-color__${id}`, folder: `folder-color__${id}`,
+      folderExpanded: `folder-color__${id}-open`, folderOpen: `folder-color__${id}-open` });
+  }
+  return { id: 'folder-color', name: 'Folder colour', default: 'accent', options };
 }
 
 function convert(jar) {
@@ -292,6 +391,17 @@ function convert(jar) {
       const stem = basename(rule.icon, '.svg');
       const iconId = sourceIds.get(`${kind}/${stem}`);
       if (!iconId) continue;
+      const group = kind === 'files' ? packOf(rule) : '';
+      assert.ok(group || !rule.iconPack, `unknown icon pack ${rule.iconPack}`);
+      if (group) {
+        // A pack's rule is a pattern of its group, so the pack can be turned off; its `fileNames` are examples
+        // the pattern already matches.
+        const pattern = PATTERN_FIXES[rule.pattern] ?? rule.pattern;
+        if (pattern && !Object.hasOwn(unsupported, pattern)) {
+          convertedPatterns.push({ pattern, icon: iconId, ignoreCase: true, ...(pattern.includes('/') && { path: true }), group });
+        }
+        continue;
+      }
       for (const value of (rule[attr] || '').split(',')) {
         const name = value.trim().toLowerCase();
         if (name && !/[*?/\\]/.test(name)) mapping[name] = iconId;
@@ -315,17 +425,58 @@ function convert(jar) {
     patterns.push(...convertedPatterns.reverse());
   }
   const overrides = uiOverrides(common, definitions, skipped);
+  const roleFolderNames = FOLDER_ROLES.filter(role => Object.hasOwn(overrides, role) || NAMED_ROLES.has(role));
+  const arrows = arrowChoice(archive, definitions, overrides);
+  const folderColor = folderColorChoice(archive, definitions);
+  const pack = key => ICON_PACKS[key].id;
+  const groups = Object.values(ICON_PACKS).map(({ id, name, icon }) => ({ id, name, enabled: true, icon }));
   const theme = {
     iconDefinitions: definitions, file: 'file', folder: 'folder__folder',
     folderExpanded: 'folder_open__folder', fileExtensions: extensions,
     fileNames: names, folderNames: folders, patterns, overrides, folderOpen: 'folder_open__folder',
-    settings: [{ title: 'File and folder icons', items: [
-      { option: 'hideFiles', invert: true, label: 'Show file icons' },
-      { option: 'hideFolders', invert: true, label: 'Show folder icons' },
-      { option: 'hideUiIcons', invert: true, label: 'Show UI icons', hint: 'Tool windows, actions and file types' },
-      { option: 'hidePsiIcons', invert: true, label: 'Show symbol icons', hint: 'Classes, methods and other code elements' },
-      { option: 'hollowFolders', label: 'Use open icons for folders containing an open file' },
-    ] }],
+    roleFolderNames, groups,
+    choices: [
+      folderColor,
+      arrows,
+      { id: 'angular', name: 'Angular', default: 'angular', options: [
+        { id: 'angular', name: 'Angular', icon: 'angular2', groups: [pack('ANGULAR2')] },
+        { id: 'angularjs', name: 'AngularJS', icon: 'angularjs', groups: [pack('ANGULAR')] },
+        { id: 'none', name: 'None', icon: 'typescript' },
+      ] },
+      { id: 'css', name: 'CSS', default: 'default', options: [
+        { id: 'default', name: 'Default', icon: 'css' },
+        { id: 'alternative', name: 'Alternative', icon: 'css2', groups: [pack('CSS')] },
+      ] },
+    ],
+    accent: true,
+    settings: [
+      { title: 'File and folder icons', items: [
+        { option: 'hideFiles', invert: true, label: 'Show file icons' },
+        { option: 'hideFolders', invert: true, label: 'Show folder icons' },
+        { option: 'hideUiIcons', invert: true, label: 'Show UI icons', hint: 'Tool windows, actions and file types' },
+        { option: 'hidePsiIcons', invert: true, label: 'Show symbol icons', hint: 'Classes, methods and other code elements' },
+        { option: 'fileIconsForCode', label: 'Show file icons for Java and Kotlin classes', hint: 'The class kind becomes a small badge on the icon' },
+        { option: 'hollowFolders', label: 'Use open icons for folders containing an open file' },
+      ] },
+      { title: 'Colours', items: [
+        { option: 'choice', choice: folderColor.id, presentation: 'radio' },
+        { option: 'accent', label: 'Custom accent colour', hint: 'Folders and tree arrows drawn in the accent colour', default: '#80CBC4' },
+        { option: 'monochrome', label: 'Monochrome icons', default: '#546E7A' },
+      ] },
+      { title: 'Tree arrows', items: [
+        { option: 'choice', choice: arrows.id, label: 'Arrows style', presentation: 'radio',
+          hint: 'Also used by menus and drop-down lists' },
+      ] },
+      { title: 'Icon packs', items: [
+        { option: 'groups', columns: 2, label: 'Framework icons' },
+        { option: 'choice', choice: 'angular', presentation: 'radio' },
+        { option: 'choice', choice: 'css', label: 'CSS icon', presentation: 'radio' },
+      ] },
+      { title: 'Size', items: [
+        { option: 'iconSize', label: 'Custom icon size', default: 16 },
+        { option: 'rowHeight', label: 'Custom row height', default: 24 },
+      ] },
+    ],
   };
   assert.ok(Object.keys(definitions).length <= 5000);
   assert.ok([extensions, names, folders, patterns].reduce((sum, value) => sum + Object.keys(value).length, 0) <= 20000);
@@ -337,12 +488,28 @@ function convert(jar) {
   for (const rule of patterns) {
     assert.ok(definitions[rule.icon]);
     if (rule.openIcon) assert.ok(definitions[rule.openIcon]);
+    if (rule.group) assert.ok(groups.some(group => group.id === rule.group), rule.group);
+  }
+  for (const group of groups) {
+    assert.ok(definitions[group.icon], group.icon);
+    assert.ok(patterns.some(rule => rule.group === group.id), `empty group ${group.id}`);
+  }
+  for (const choice of theme.choices) {
+    for (const option of choice.options) {
+      for (const id of [option.icon, option.folder, option.folderExpanded, option.folderOpen,
+        ...Object.values(option.overrides ?? {})].filter(Boolean)) assert.ok(definitions[id], id);
+    }
   }
   writeFileSync(resolve(root, 'icons/theme.json'), JSON.stringify(theme, null, 2) + '\n');
   for (const iconId of pathIcons.icons) assert.ok(definitions[iconId], iconId);
   mkdirSync(resolve(root, 'rules'), { recursive: true });
-  // One rule per line: [priority, regex, icon id ('' for rules the icon theme already handles)].
-  writeFileSync(resolve(root, 'rules/path-icons.json'), `{"globs": ${JSON.stringify(pathIcons.globs)},\n"rules": [\n${
+  // One rule per line: [priority, regex, icon id ('' for rules the icon theme already handles), icon pack ('' for none)].
+  // Packs: the icon packs (theme group ids) of folder rules, which the plugin's settings can turn off.
+  for (const id of pathIcons.packs) {
+    assert.ok(Object.values(ICON_PACKS).some(pack => pack.id === id && pack.path), `pack ${id} needs path: true`);
+  }
+  writeFileSync(resolve(root, 'rules/path-icons.json'), `{"globs": ${JSON.stringify(pathIcons.globs)},\n"packs": ${
+    JSON.stringify(pathIcons.packs)},\n"rules": [\n${
     pathIcons.rules.map(rule => JSON.stringify(rule)).join(',\n')}\n]}\n`);
   writeFileIcons(pathIcons.icons, definitions);
   console.log(JSON.stringify(Object.fromEntries(Object.entries(theme)
@@ -350,6 +517,8 @@ function convert(jar) {
     .map(([key, value]) => [key, Object.keys(value).length])), null, 2));
   console.log('Oversized SVGs skipped:', skipped.join(', '));
   console.log('Unsupported source patterns (matched by the plugin by path):', Object.keys(unsupported).length);
+  console.log('Role folders with named icons:', roleFolderNames.join(', '));
+  console.log('Icon packs:', groups.map(group => `${group.id} (${patterns.filter(rule => rule.group === group.id).length})`).join(', '));
   console.log('Path rules:', pathIcons.rules.length, 'with', pathIcons.icons.length, 'icons; globs:', pathIcons.globs.join(' '));
 }
 

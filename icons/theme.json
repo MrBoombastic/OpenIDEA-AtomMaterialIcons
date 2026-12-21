@@ -2620,11 +2620,11 @@
       "light": "icons/ui/glyphs/expui/nodes/runnableMark.svg",
       "dark": "icons/ui/glyphs/expui/nodes/runnableMark_dark.svg"
     },
+    "ui__glyphs.expui.nodes.symlink": "icons/ui/glyphs/expui/nodes/symlink.svg",
     "ui__files.expui.filetypes.text": "icons/ui/files/expui/fileTypes/text.svg",
     "ui__files.expui.filetypes.unknown": "icons/ui/files/expui/fileTypes/unknown.svg",
     "ui__files.expui.filetypes.anytype": "icons/ui/files/expui/fileTypes/anyType.svg",
     "ui__files.expui.filetypes.json": "icons/ui/files/expui/fileTypes/json.svg",
-    "ui__files.expui.filetypes.markdown": "icons/ui/files/expui/fileTypes/markdown.svg",
     "ui__files.expui.filetypes.image": "icons/ui/files/expui/fileTypes/image.svg",
     "ui__files.expui.filetypes.config": "icons/ui/files/expui/fileTypes/config.svg",
     "ui__files.expui.filetypes.javascript": "icons/ui/files/expui/fileTypes/javaScript.svg",
@@ -2664,7 +2664,6 @@
       "light": "icons/ui/icons/expui/toolwindows/find.svg",
       "dark": "icons/ui/icons/expui/toolwindows/find_dark.svg"
     },
-    "ui__icons.actions.findentirefile": "icons/ui/icons/actions/findEntireFile.svg",
     "ui__icons.expui.toolwindows.bookmarks": "icons/ui/icons/expui/toolwindows/bookmarks.svg",
     "ui__icons.expui.toolwindows.commit": {
       "light": "icons/ui/icons/expui/toolwindows/commit.svg",
@@ -2693,11 +2692,17 @@
     "ui__icons.expui.toolwindows.build": "icons/ui/icons/expui/toolwindows/build.svg",
     "ui__icons.expui.general.chevronright": "icons/ui/icons/expui/general/chevronRight.svg",
     "ui__icons.expui.general.chevrondown": "icons/ui/icons/expui/general/chevronDown.svg",
+    "ui__icons.expui.general.chevrondownlarge": "icons/ui/icons/expui/general/chevronDownLarge.svg",
     "ui__icons.expui.general.chevronup": "icons/ui/icons/expui/general/chevronUp.svg",
     "ui__icons.expui.general.chevronleft": "icons/ui/icons/expui/general/chevronLeft.svg",
     "ui__icons.expui.general.close": "icons/ui/icons/expui/general/close.svg",
+    "ui__icons.expui.windows.closeactive": {
+      "light": "icons/ui/icons/expui/windows/closeActive.svg",
+      "dark": "icons/ui/icons/expui/windows/closeActive_dark.svg"
+    },
     "ui__icons.expui.general.add": "icons/ui/icons/expui/general/add.svg",
     "ui__icons.expui.general.remove": "icons/ui/icons/expui/general/remove.svg",
+    "ui__icons.expui.toolbar.unknown": "icons/ui/icons/expui/toolbar/unknown.svg",
     "ui__icons.expui.general.morevertical": "icons/ui/icons/expui/general/moreVertical.svg",
     "ui__icons.expui.general.morehorizontal": "icons/ui/icons/expui/general/moreHorizontal.svg",
     "ui__icons.expui.general.search": "icons/ui/icons/expui/general/search.svg",
@@ -2710,6 +2715,7 @@
     "ui__icons.expui.inline.newline": "icons/ui/icons/expui/inline/newLine.svg",
     "ui__icons.expui.inline.searchhistory": "icons/ui/icons/expui/inline/searchHistory.svg",
     "ui__icons.expui.general.filter": "icons/ui/icons/expui/general/filter.svg",
+    "ui__icons.actions.groupby": "icons/ui/icons/actions/groupBy.svg",
     "ui__icons.expui.general.refresh": "icons/ui/icons/expui/general/refresh.svg",
     "ui__icons.expui.general.settings": {
       "light": "icons/ui/icons/expui/general/settings.svg",
@@ -2719,7 +2725,10 @@
     "ui__icons.expui.general.splitvertically": "icons/ui/icons/expui/general/splitVertically.svg",
     "ui__icons.expui.general.splithorizontally": "icons/ui/icons/expui/general/splitHorizontally.svg",
     "ui__icons.expui.general.editoronly": "icons/ui/icons/expui/general/editorOnly.svg",
+    "ui__icons.expui.actions.swappanels": "icons/ui/icons/expui/actions/swapPanels.svg",
+    "ui__icons.general.externaltools": "icons/ui/icons/general/externalTools.svg",
     "ui__icons.expui.general.editorpreview": "icons/ui/icons/expui/general/editorPreview.svg",
+    "ui__icons.expui.general.previewhorizontally": "icons/ui/icons/expui/general/previewHorizontally.svg",
     "ui__icons.expui.general.previewonly": "icons/ui/icons/expui/general/previewOnly.svg",
     "ui__icons.expui.image.fitcontent": "icons/ui/icons/expui/image/fitContent.svg",
     "ui__icons.expui.general.hide": {
@@ -2730,6 +2739,7 @@
     "ui__icons.expui.general.show": "icons/ui/icons/expui/general/show.svg",
     "ui__icons.expui.actions.showreadaccess": "icons/ui/icons/expui/actions/showReadAccess.svg",
     "ui__icons.expui.actions.showwriteaccess": "icons/ui/icons/expui/actions/showWriteAccess.svg",
+    "ui__icons.expui.actions.showimportstatements": "icons/ui/icons/expui/actions/showImportStatements.svg",
     "ui__icons.expui.general.locked": "icons/ui/icons/expui/general/locked.svg",
     "ui__icons.expui.filetypes.scratches": "icons/ui/icons/expui/fileTypes/scratches.svg",
     "ui__icons.expui.ide.externallink": "icons/ui/icons/expui/ide/externalLink.svg",
@@ -2754,6 +2764,7 @@
     "ui__icons.expui.general.right": "icons/ui/icons/expui/general/right.svg",
     "ui__icons.expui.general.up": "icons/ui/icons/expui/general/up.svg",
     "ui__icons.expui.general.down": "icons/ui/icons/expui/general/down.svg",
+    "ui__icons.expui.general.scrolldown": "icons/ui/icons/expui/general/scrollDown.svg",
     "ui__icons.expui.general.undo": "icons/ui/icons/expui/general/undo.svg",
     "ui__icons.expui.general.redo": "icons/ui/icons/expui/general/redo.svg",
     "ui__icons.expui.general.listfiles": "icons/ui/icons/expui/general/listFiles.svg",
@@ -2771,19 +2782,26 @@
       "dark": "icons/ui/icons/expui/general/history_dark.svg"
     },
     "ui__glyphs.expui.nodes.datatables": "icons/ui/glyphs/expui/nodes/dataTables.svg",
+    "ui__icons.expui.general.import": "icons/ui/icons/expui/general/import.svg",
     "ui__icons.expui.bookmarks.bookmark": "icons/ui/icons/expui/bookmarks/bookmark.svg",
     "ui__icons.expui.status.error": "icons/ui/icons/expui/status/error.svg",
     "ui__icons.expui.status.warning": "icons/ui/icons/expui/status/warning.svg",
     "ui__icons.expui.status.info": "icons/ui/icons/expui/status/info.svg",
     "ui__icons.expui.status.success": "icons/ui/icons/expui/status/success.svg",
     "ui__icons.expui.run.run": "icons/ui/icons/expui/run/run.svg",
+    "ui__icons.expui.run.testpassed": "icons/ui/icons/expui/run/testPassed.svg",
+    "ui__icons.expui.run.testfailed": "icons/ui/icons/expui/run/testFailed.svg",
+    "ui__icons.expui.run.testignored": "icons/ui/icons/expui/run/testIgnored.svg",
+    "ui__icons.expui.run.testnotrunyet": "icons/ui/icons/expui/run/testNotRunYet.svg",
+    "ui__icons.expui.run.showpassed": "icons/ui/icons/expui/run/showPassed.svg",
+    "ui__icons.expui.run.showignored": "icons/ui/icons/expui/run/showIgnored.svg",
+    "ui__icons.expui.runconfigurations.sortbyduration": "icons/ui/icons/expui/runConfigurations/sortByDuration.svg",
     "ui__icons.expui.run.debug": "icons/ui/icons/expui/run/debug.svg",
     "ui__icons.expui.run.runwithcoverage": {
       "light": "icons/ui/icons/expui/run/runWithCoverage.svg",
       "dark": "icons/ui/icons/expui/run/runWithCoverage_dark.svg"
     },
     "ui__icons.expui.run.profile": "icons/ui/icons/expui/run/profile.svg",
-    "ui__icons.expui.toolwindows.coverage": "icons/ui/icons/expui/toolwindows/coverage.svg",
     "ui__icons.expui.toolwindows.profiler": "icons/ui/icons/expui/toolwindows/profiler.svg",
     "ui__icons.expui.gutter.run": "icons/ui/icons/expui/gutter/run.svg",
     "ui__icons.expui.actions.runall": "icons/ui/icons/expui/actions/runAll.svg",
@@ -2793,11 +2811,16 @@
     "ui__icons.expui.gutter.implementingmethod": "icons/ui/icons/expui/gutter/implementingMethod.svg",
     "ui__icons.expui.gutter.overridenmethod": "icons/ui/icons/expui/gutter/overridenMethod.svg",
     "ui__icons.expui.gutter.overridingmethod": "icons/ui/icons/expui/gutter/overridingMethod.svg",
+    "ui__icons.expui.gutter.recursivemethod": "icons/ui/icons/expui/gutter/recursiveMethod.svg",
+    "ui__icons.expui.gutter.implementingfunctionalinterface": "icons/ui/icons/expui/gutter/implementingFunctionalInterface.svg",
+    "ui__icons.expui.gutter.javadocread": "icons/ui/icons/expui/gutter/javadocRead.svg",
+    "ui__icons.expui.gutter.javadocedit": "icons/ui/icons/expui/gutter/javadocEdit.svg",
     "ui__icons.expui.run.stop": "icons/ui/icons/expui/run/stop.svg",
     "ui__icons.expui.run.rerun": {
       "light": "icons/ui/icons/expui/run/rerun.svg",
       "dark": "icons/ui/icons/expui/run/rerun_dark.svg"
     },
+    "ui__icons.expui.actions.rerunautomatically": "icons/ui/icons/expui/actions/rerunAutomatically.svg",
     "ui__icons.expui.run.rerun_stroke": "icons/ui/icons/expui/run/rerun_stroke.svg",
     "ui__icons.expui.run.restartdebug": "icons/ui/icons/expui/run/restartDebug.svg",
     "ui__icons.expui.run.restartdebug_stroke": "icons/ui/icons/expui/run/restartDebug_stroke.svg",
@@ -2823,12 +2846,12 @@
     "ui__icons.expui.breakpoints.breakpointexception": "icons/ui/icons/expui/breakpoints/breakpointException.svg",
     "ui__icons.expui.run.mutebreakpoints": "icons/ui/icons/expui/run/muteBreakpoints.svg",
     "ui__icons.expui.run.viewbreakpoints": "icons/ui/icons/expui/run/viewBreakpoints.svg",
+    "ui__icons.expui.actions.profilememory": "icons/ui/icons/expui/actions/profileMemory.svg",
     "ui__icons.expui.build.taskgroup": "icons/ui/icons/expui/build/taskGroup.svg",
     "ui__icons.expui.build.toggleofflinemode": "icons/ui/icons/expui/build/toggleOfflineMode.svg",
     "ui__icons.expui.build.dependencyanalyzer": "icons/ui/icons/expui/build/dependencyAnalyzer.svg",
     "ui__icons.expui.build.build": "icons/ui/icons/expui/build/build.svg",
     "ui__icons.expui.build.rebuild": "icons/ui/icons/expui/build/rebuild.svg",
-    "ui__icons.expui.run.showignored": "icons/ui/icons/expui/run/showIgnored.svg",
     "ui__icons.expui.general.runanything": "icons/ui/icons/expui/general/runAnything.svg",
     "ui__glyphs.expui.nodes.library": "icons/ui/glyphs/expui/nodes/library.svg",
     "ui__icons.expui.vcs.commit": "icons/ui/icons/expui/vcs/commit.svg",
@@ -2837,10 +2860,13 @@
     "ui__icons.expui.vcs.update": "icons/ui/icons/expui/vcs/update.svg",
     "ui__icons.expui.vcs.push": "icons/ui/icons/expui/vcs/push.svg",
     "ui__icons.expui.vcs.fetch": "icons/ui/icons/expui/vcs/fetch.svg",
+    "ui__icons.expui.vcs.merge": "icons/ui/icons/expui/vcs/merge.svg",
     "ui__icons.expui.vcs.changesupdate-12x12": "icons/ui/icons/expui/vcs/changesUpdate@12x12.svg",
     "ui__icons.expui.vcs.changespush-12x12": "icons/ui/icons/expui/vcs/changesPush@12x12.svg",
     "ui__icons.expui.vcs.diff": "icons/ui/icons/expui/vcs/diff.svg",
     "ui__icons.expui.vcs.revert": "icons/ui/icons/expui/vcs/revert.svg",
+    "ui__icons.expui.vcs.patch": "icons/ui/icons/expui/vcs/patch.svg",
+    "ui__icons.expui.vcs.cherrypick": "icons/ui/icons/expui/vcs/cherryPick.svg",
     "ui__icons.expui.diff.applynotconflictsleft": "icons/ui/icons/expui/diff/applyNotConflictsLeft.svg",
     "ui__icons.expui.diff.applynotconflicts": "icons/ui/icons/expui/diff/applyNotConflicts.svg",
     "ui__icons.expui.diff.applynotconflictsright": "icons/ui/icons/expui/diff/applyNotConflictsRight.svg",
@@ -2869,6 +2895,18 @@
       "light": "icons/ui/icons/expui/diff/remove@14x14.svg",
       "dark": "icons/ui/icons/expui/diff/remove@14x14_dark.svg"
     },
+    "ui__icons.expui.diff.guttercheckbox-14x14": {
+      "light": "icons/ui/icons/expui/diff/gutterCheckBox@14x14.svg",
+      "dark": "icons/ui/icons/expui/diff/gutterCheckBox@14x14_dark.svg"
+    },
+    "ui__icons.expui.diff.guttercheckboxselected-14x14": {
+      "light": "icons/ui/icons/expui/diff/gutterCheckBoxSelected@14x14.svg",
+      "dark": "icons/ui/icons/expui/diff/gutterCheckBoxSelected@14x14_dark.svg"
+    },
+    "ui__icons.expui.diff.guttercheckboxindeterminate-14x14": {
+      "light": "icons/ui/icons/expui/diff/gutterCheckBoxIndeterminate@14x14.svg",
+      "dark": "icons/ui/icons/expui/diff/gutterCheckBoxIndeterminate@14x14_dark.svg"
+    },
     "ui__icons.expui.diff.revert-14x14": "icons/ui/icons/expui/diff/revert@14x14.svg",
     "ui__icons.expui.vcs.shelve": "icons/ui/icons/expui/vcs/shelve.svg",
     "ui__icons.expui.vcs.unshelve": {
@@ -2880,7 +2918,6 @@
     "ui__icons.expui.inline.inlineaddhover": "icons/ui/icons/expui/inline/inlineAddHover.svg",
     "ui__icons.actions.editsource": "icons/ui/icons/actions/editSource.svg",
     "ui__icons.expui.general.greencheckmark": "icons/ui/icons/expui/general/greenCheckmark.svg",
-    "ui__icons.expui.run.testnotrunyet": "icons/ui/icons/expui/run/testNotRunYet.svg",
     "ui__icons.expui.run.testerror": "icons/ui/icons/expui/run/testError.svg",
     "ui__icons.expui.run.testskipped": "icons/ui/icons/expui/run/testSkipped.svg",
     "ui__icons.expui.status.failedinprogress": "icons/ui/icons/expui/status/failedInProgress.svg",
@@ -2893,7 +2930,31 @@
     "ui__glyphs.expui.nodes.method": "icons/ui/glyphs/expui/nodes/method.svg",
     "ui__glyphs.expui.nodes.function": "icons/ui/glyphs/expui/nodes/function.svg",
     "ui__glyphs.expui.nodes.field": "icons/ui/glyphs/expui/nodes/field.svg",
-    "ui__glyphs.expui.nodes.variable": "icons/ui/glyphs/expui/nodes/variable.svg"
+    "ui__glyphs.expui.nodes.variable": "icons/ui/glyphs/expui/nodes/variable.svg",
+    "arrow__material-right": "icons/ui/arrows/material-right.svg",
+    "arrow__material-down": "icons/ui/arrows/material-down.svg",
+    "arrow__darcula-right": "icons/ui/arrows/darcula-right.svg",
+    "arrow__darcula-down": "icons/ui/arrows/darcula-down.svg",
+    "arrow__plus-minus-right": "icons/ui/arrows/plus-minus-right.svg",
+    "arrow__plus-minus-down": "icons/ui/arrows/plus-minus-down.svg",
+    "arrow__arrows-right": "icons/ui/arrows/arrows-right.svg",
+    "arrow__arrows-down": "icons/ui/arrows/arrows-down.svg",
+    "folder-color__blue-grey": "icons/folders-color/blue-grey.svg",
+    "folder-color__blue-grey-open": "icons/folders-color/blue-grey-open.svg",
+    "folder-color__blue": "icons/folders-color/blue.svg",
+    "folder-color__blue-open": "icons/folders-color/blue-open.svg",
+    "folder-color__teal": "icons/folders-color/teal.svg",
+    "folder-color__teal-open": "icons/folders-color/teal-open.svg",
+    "folder-color__green": "icons/folders-color/green.svg",
+    "folder-color__green-open": "icons/folders-color/green-open.svg",
+    "folder-color__amber": "icons/folders-color/amber.svg",
+    "folder-color__amber-open": "icons/folders-color/amber-open.svg",
+    "folder-color__orange": "icons/folders-color/orange.svg",
+    "folder-color__orange-open": "icons/folders-color/orange-open.svg",
+    "folder-color__red": "icons/folders-color/red.svg",
+    "folder-color__red-open": "icons/folders-color/red-open.svg",
+    "folder-color__purple": "icons/folders-color/purple.svg",
+    "folder-color__purple-open": "icons/folders-color/purple-open.svg"
   },
   "file": "file",
   "folder": "folder__folder",
@@ -4172,12 +4233,6 @@
     "en_us.yml": "i18nlang",
     "de_de.yaml": "i18nlang",
     "be.json": "i18nlang",
-    "mytest.java": "testjava",
-    "mytest.kt": "testkt",
-    "my_test.ruby": "testruby",
-    "controller_spec.rb": "rspec",
-    "my.test.php": "testphp",
-    "mytest.php": "testphp",
     ".eleventy.js": "11ty",
     ".11ty.js": "11ty",
     ".eleventyignore": "11ty",
@@ -4203,14 +4258,6 @@
     ".angular.json": "angularcli",
     "angular.js": "angularjs",
     "angular.min.js": "angularjs",
-    "angular-routing.js": "angularrouting",
-    "angular_routing.ts": "angularrouting",
-    "app-routing.module.js": "angularapprouting",
-    "app-routing.module.ts": "angularapprouting",
-    "app-routing.module.dart": "angularapprouting",
-    "ng-tailwind.js": "angulartailwind",
-    "ng-tailwind.ts": "angulartailwind",
-    "ng-tailwind.dart": "angulartailwind",
     "ansible.yml": "ansible",
     "site.yml": "ansible",
     "webservers.yml": "ansible",
@@ -5112,18 +5159,6 @@
     "next.config.mjs": "nextjs",
     "next.config.cjs": "nextjs",
     "next.config.ts": "nextjs",
-    "404.js": "next-404",
-    "404.jsx": "next-404",
-    "not-found.js": "next-404",
-    "not-found.jsx": "next-404",
-    "error.js": "next-error",
-    "error.jsx": "next-error",
-    "layout.js": "next-layout",
-    "layout.jsx": "next-layout",
-    "page.js": "next-page",
-    "page.jsx": "next-page",
-    "route.js": "next-route",
-    "route.jsx": "next-route",
     "nightwatch.config.js": "nightwatch",
     "nightwatch.conf.mjs": "nightwatch",
     "nightwatch.config.cjs": "nightwatch",
@@ -5349,20 +5384,6 @@
     "quokka.config.mjs": "quokka",
     "quokka.config.ts": "quokka",
     "rails": "rails",
-    "users_channel.rb": "railschannel",
-    "users_concern.rb": "railsconcern",
-    "users_controller.rb": "railscontroller",
-    "database.yml": "railsdb",
-    "user_factory.rb": "railsfactory",
-    "user_fixture.rb": "railsfixture",
-    "users_helper.rb": "railshelper",
-    "users_job.rb": "railsjob",
-    "users_mailer.rb": "railsmailer",
-    "routes.rb": "railsroutes",
-    "users_schema.rb": "railsschema",
-    "user_serializer.rb": "railsserializer",
-    "users_service.rb": "railsservice",
-    "seed.rb": "railsseed",
     "rakefile": "rakefile",
     "raphael.min.js": "raphael",
     "raphael.js": "raphael",
@@ -5371,11 +5392,6 @@
     "razzle.config.yaml": "razzle",
     ".readthedocs.yml": "readthedocs",
     ".readthedocs.yaml": "readthedocs",
-    "atom.js": "recoil",
-    "atoms.ts": "recoil",
-    "icons.atoms.js": "recoil",
-    "bla.selector.js": "recoil",
-    "bla.selectors.ts": "recoil",
     "redwood.toml": "redwood",
     "remix.config.js": "remix",
     "remix.config.mjs": "remix",
@@ -5394,77 +5410,6 @@
     ".s2iignore": "redhat",
     "redis-config.yml": "redis",
     "redis-config.yaml": "redis",
-    "action.js": "redux-action",
-    "actions.ts": "redux-action",
-    "actions.tsx": "redux-action",
-    "myaction.js": "redux-action",
-    "myactions.js": "redux-action",
-    "my-actions.js": "redux-action",
-    "actions.cjs": "redux-action",
-    "action.mjs": "redux-action",
-    "epic.js": "redux-epic",
-    "epics.ts": "redux-epic",
-    "epic.jsx": "redux-epic",
-    "epics.tsx": "redux-epic",
-    "myepic.js": "redux-epic",
-    "myepics.js": "redux-epic",
-    "my-epics.js": "redux-epic",
-    "epic.cjs": "redux-epic",
-    "epics.mjs": "redux-epic",
-    "thunk.js": "redux-thunk",
-    "thunks.ts": "redux-thunk",
-    "thunk.jsx": "redux-thunk",
-    "thunks.tsx": "redux-thunk",
-    "mythunk.js": "redux-thunk",
-    "mythunks.js": "redux-thunk",
-    "my-thunks.js": "redux-thunk",
-    "thunk.cjs": "redux-thunk",
-    "thunks.mjs": "redux-thunk",
-    "saga.js": "redux-saga",
-    "sagas.ts": "redux-saga",
-    "saga.jsx": "redux-saga",
-    "sagas.tsx": "redux-saga",
-    "mysaga.js": "redux-saga",
-    "mysagas.js": "redux-saga",
-    "my-sagas.js": "redux-saga",
-    "saga.cjs": "redux-saga",
-    "sagas.mjs": "redux-saga",
-    "selector.js": "redux-selector",
-    "selectors.ts": "redux-selector",
-    "selector.jsx": "redux-selector",
-    "selectors.tsx": "redux-selector",
-    "myselector.js": "redux-selector",
-    "myselectors.js": "redux-selector",
-    "my-selectors.js": "redux-selector",
-    "selector.cjs": "redux-selector",
-    "selectors.mjs": "redux-selector",
-    "reducer.js": "redux-reducer",
-    "reducer.ts": "redux-reducer",
-    "reducer.jsx": "redux-reducer",
-    "reducer.tsx": "redux-reducer",
-    "myreducer.js": "redux-reducer",
-    "myreducers.js": "redux-reducer",
-    "my-reducers.js": "redux-reducer",
-    "reducers.cjs": "redux-reducer",
-    "reducer.mjs": "redux-reducer",
-    "slice.js": "redux-slice",
-    "slice.ts": "redux-slice",
-    "slice.jsx": "redux-slice",
-    "slice.tsx": "redux-slice",
-    "myslice.js": "redux-slice",
-    "myslices.js": "redux-slice",
-    "my-slices.js": "redux-slice",
-    "slice.cjs": "redux-slice",
-    "slices.mjs": "redux-slice",
-    "store.js": "redux-store",
-    "store.ts": "redux-store",
-    "store.jsx": "redux-store",
-    "store.tsx": "redux-store",
-    "mystore.js": "redux-store",
-    "mystores.js": "redux-store",
-    "my-stores.js": "redux-store",
-    "store.cjs": "redux-store",
-    "stores.mjs": "redux-store",
     ".rehyperc": "rehype",
     ".rehyperc.js": "rehype",
     ".rehyperc.mjs": "rehype",
@@ -5528,6 +5473,7 @@
     "rslib.config.js": "rstack",
     "rslib.config.mjs": "rstack",
     "rslib.config.ts": "rstack",
+    "controller_spec.rb": "rspec",
     "model_spec.rb": "rspec",
     "rsyncd.conf": "rsync",
     ".irbrc": "rubyrc",
@@ -8835,7 +8781,8 @@
     {
       "pattern": ".*\\.constants?\\.[cm]?[tj]s$",
       "icon": "nestconstants",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": "^karma\\.conf(ig)?\\.([cm]?js|ts|coffee)$",
@@ -8920,7 +8867,8 @@
     {
       "pattern": ".*\\.?(test|spec)\\.([cm]?js|es6)$",
       "icon": "testjs",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.[jw]?bmp$",
@@ -10077,42 +10025,50 @@
     {
       "pattern": ".*([sS])tores?\\.([cm]?jsx?|tsx?)$",
       "icon": "redux-store",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "redux"
     },
     {
       "pattern": ".*([sS])lices?\\.[cm]?(js|ts)$",
       "icon": "redux-slice",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "redux"
     },
     {
       "pattern": ".*([rR])educers?\\.([cm]?jsx?|tsx?)$",
       "icon": "redux-reducer",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "redux"
     },
     {
       "pattern": ".*([sS])electors?\\.([cm]?jsx?|tsx?)$",
       "icon": "redux-selector",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "redux"
     },
     {
       "pattern": ".*([sS])agas?\\.([cm]?jsx?|tsx?)$",
       "icon": "redux-saga",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "redux"
     },
     {
       "pattern": ".*([tT])hunks?\\.([cm]?jsx?|tsx?)$",
       "icon": "redux-thunk",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "redux"
     },
     {
       "pattern": ".*([eE])pics?\\.([cm]?jsx?|tsx?)$",
       "icon": "redux-epic",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "redux"
     },
     {
       "pattern": ".*([aA])ctions?\\.([cm]?jsx?|tsx?)$",
       "icon": "redux-action",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "redux"
     },
     {
       "pattern": "^redis-config\\.ya?ml",
@@ -10177,7 +10133,8 @@
     {
       "pattern": ".*\\.?(atoms?|selectors?)\\.([cm]?jsx?|tsx?)$",
       "icon": "recoil",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "recoil"
     },
     {
       "pattern": "^\\.readthedocs\\.ya?ml$",
@@ -10197,72 +10154,86 @@
     {
       "pattern": "^seed\\.rb$",
       "icon": "railsseed",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_service\\.rb$",
       "icon": "railsservice",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_serializer\\.rb$",
       "icon": "railsserializer",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_schema\\.rb$",
       "icon": "railsschema",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": "^routes\\.rb$",
       "icon": "railsroutes",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_mailer\\.rb$",
       "icon": "railsmailer",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_job\\.rb$",
       "icon": "railsjob",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_helper\\.rb$",
       "icon": "railshelper",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_fixture\\.rb$",
       "icon": "railsfixture",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_factory\\.rb$",
       "icon": "railsfactory",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": "database\\.ya?ml$",
       "icon": "railsdb",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_controller\\.rb$",
       "icon": "railscontroller",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_concern\\.rb$",
       "icon": "railsconcern",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": ".*_channel\\.rb$",
       "icon": "railschannel",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "rails"
     },
     {
       "pattern": "^rails$",
@@ -10877,62 +10848,74 @@
     {
       "pattern": ".*\\.selectors?\\.[cm]?[tj]sx?$",
       "icon": "ngrx-selectors",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "ngrx"
     },
     {
       "pattern": ".*\\.states?\\.[cm]?[tj]sx?$",
       "icon": "ngrx-state",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "ngrx"
     },
     {
       "pattern": ".*\\.repo(s|sitory|sitories)?\\.[cm]?[tj]sx?$",
       "icon": "ngrx-repo",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "ngrx"
     },
     {
       "pattern": ".*\\.reducers?\\.[cm]?[tj]sx?$",
       "icon": "ngrx-reducers",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "ngrx"
     },
     {
       "pattern": ".*\\.entit(y|ies)\\.[cm]?[tj]sx?$",
       "icon": "ngrx-entities",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "ngrx"
     },
     {
       "pattern": ".*\\.effects?\\.[cm]?[tj]sx?$",
       "icon": "ngrx-effects",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "ngrx"
     },
     {
       "pattern": ".*\\.actions?\\.[cm]?[tj]sx?$",
       "icon": "ngrx-actions",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "ngrx"
     },
     {
       "pattern": "^.*\\.?route\\.[cm]?[tj]sx?$",
       "icon": "next-route",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nextjs"
     },
     {
       "pattern": "^.*\\.?page\\.[cm]?[tj]sx?$",
       "icon": "next-page",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nextjs"
     },
     {
       "pattern": "^.*\\.?layout\\.[cm]?[tj]sx?$",
       "icon": "next-layout",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nextjs"
     },
     {
       "pattern": "^.*\\.?error\\.[cm]?[tj]sx?$",
       "icon": "next-error",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nextjs"
     },
     {
       "pattern": "^.*\\.?(404|not-found)\\.[cm]?[tj]sx?$",
       "icon": "next-404",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nextjs"
     },
     {
       "pattern": "^next\\.config\\.[cm]?[jt]s$",
@@ -10967,187 +10950,224 @@
     {
       "pattern": ".*\\.utils?\\.[cm]?[tj]s$",
       "icon": "nestutil",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.types?\\.[cm]?[tj]s$",
       "icon": "nesttypes",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.subscriber\\.[cm]?[tj]s$",
       "icon": "nestsubscriber",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.strategy\\.[cm]?[tj]s$",
       "icon": "neststrategy",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.service\\.[cm]?[tj]s$",
       "icon": "nestservice",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.schema\\.[cm]?[tj]s$",
       "icon": "nestschema",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.scalar\\.[cm]?[tj]s$",
       "icon": "nestscalar",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.resolvers?\\.[cm]?[tj]s$",
       "icon": "nestresolver",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.repository\\.[cm]?[tj]s$",
       "icon": "nestrepository",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.queues?\\.[cm]?[tj]s$",
       "icon": "nestqueues",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.provider\\.[cm]?[tj]s$",
       "icon": "nestprovider",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.processors?\\.[cm]?[tj]s$",
       "icon": "nestprocessor",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.pipe\\.[cm]?[tj]s$",
       "icon": "nestpipe",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.module\\.[cm]?[tj]s$",
       "icon": "nestmodule",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.model\\.[cm]?[tj]s$",
       "icon": "nestmodel",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.middleware\\.[cm]?[tj]s$",
       "icon": "nestmiddleware",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.(data)?loaders\\.[cm]?[tj]s$",
       "icon": "nestloader",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.listeners?\\.[cm]?[tj]s$",
       "icon": "nestlistener",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.interceptor\\.[cm]?[tj]s$",
       "icon": "nestinterceptor",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.input\\.[cm]?[tj]s$",
       "icon": "nestinput",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.health(.*)?\\.[cm]?[tj]s$",
       "icon": "nesthealth",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.handlers?\\.[cm]?[tj]s$",
       "icon": "nesthandlers",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.guard\\.[cm]?[tj]s$",
       "icon": "nestguard",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.(gql|graphql)\\.[cm]?[tj]s$",
       "icon": "nestgql",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.gateway\\.[cm]?[tj]s$",
       "icon": "nestgateway",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.(fixture|testdata)\\.[cm]?[cm]?[tj]s$",
       "icon": "nestfixture",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.filter\\.[cm]?[tj]s$",
       "icon": "nestfilter",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.entity\\.[cm]?[tj]s$",
       "icon": "nestentity",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.e2e(-spec)?\\.[cm]?[tj]s$",
       "icon": "neste2e",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.dto\\.[cm]?[tj]s$",
       "icon": "nestdto",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.decorator\\.[cm]?[tj]s$",
       "icon": "nestdecorator",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.(cron|tasks?)\\.[cm]?[tj]s$",
       "icon": "nestcron",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.constants?\\.[cm]?[tj]s$",
       "icon": "nestconstants",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.controller\\.[cm]?[tj]s$",
       "icon": "nestcontroller",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.commands?\\.[cm]?[tj]s$",
       "icon": "nestcommands",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.(args|arguments)\\.[cm]?[tj]s$",
       "icon": "nestargs",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": ".*\\.adapter\\.[cm]?[tj]s$",
       "icon": "nestadapter",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "nest"
     },
     {
       "pattern": "\\.?nestconfig\\.json",
@@ -13540,122 +13560,146 @@
     {
       "pattern": "^.*\\.?ng-tailwind\\.(dart|[cm]?[tj]s)$",
       "icon": "angulartailwind",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.resolver\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2resolver",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.resolver\\.(dart|[cm]?[tj]s)$",
       "icon": "angularresolver",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": "^app-routing\\.module\\.(dart|[cm]?[tj]s)$",
       "icon": "angularapprouting",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.pipe\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2pipe",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.pipe\\.(dart|[cm]?[tj]s)$",
       "icon": "angularpipe",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.page\\.(dart|[cm]?[tj]s)$",
       "icon": "ionic",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.service\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2service",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.service\\.(dart|[cm]?[tj]s)$",
       "icon": "angularservice",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.module\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2module",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.module\\.(dart|[cm]?[tj]s)$",
       "icon": "angularmodule",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*[._-]routing\\.(dart|[cm]?[tj]s)$",
       "icon": "angularrouting",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.interceptor\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2interceptor",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.interceptor\\.(dart|[cm]?[tj]s)$",
       "icon": "angularinterceptor",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.guard\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2guard",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.guard\\.(dart|[cm]?[tj]s)$",
       "icon": "angularguard",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.directive\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2directive",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.directive\\.(dart|[cm]?[tj]s)$",
       "icon": "angulardirective",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.controller\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2controller",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.controller\\.(dart|[cm]?[tj]s)$",
       "icon": "angularcontroller",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.component\\.(dart|[cm]?[tj]s)$",
       "icon": "angular2component",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.component\\.(dart|[cm]?[tj]s)$",
       "icon": "angularcomponent",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.container\\.[cm]?[tj]s$",
       "icon": "ngrxjs",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angularjs"
     },
     {
       "pattern": ".*\\.(ng\\.html|ng\\.js|ng-template)$",
       "icon": "angular2",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "angular"
     },
     {
       "pattern": ".*\\.(ng\\.html|ng\\.js|ng-template)$",
@@ -13791,77 +13835,92 @@
     {
       "pattern": ".*([tT])est\\.php$",
       "icon": "testphp",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.?(test|spec)\\.ts$",
       "icon": "testts",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*([_.])(test|spec)\\.scala$",
       "icon": "testscala",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.?(test|spec)\\.rs$",
       "icon": "testrust",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*([_.])(test|spec)\\.(rb|rbs|ruby)$",
       "icon": "testruby",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.(test|spec)\\.(py|ipy|python|py[pt3iwzc]|whl|pep)$",
       "icon": "testpy",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.?(test|spec)\\.(jsx|tsx)$",
       "icon": "testreact",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.?(test|spec)\\.(perl|pl[x6]?|pm6?|ph|psgi)$",
       "icon": "testperl",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": "([tT])est\\.kt$",
       "icon": "testkt",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.?(test|spec)\\.([cm]?js|es6)$",
       "icon": "testjs",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": "([tT])est\\.java$",
       "icon": "testjava",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.?(test|spec)\\.hs$",
       "icon": "testhaskell",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*([._])(test|spec)\\.go$",
       "icon": "testgo",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.?(test|spec)\\.dart$",
       "icon": "testdart",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.?(test|spec)\\.coffee$",
       "icon": "testcoffee",
-      "ignoreCase": true
+      "ignoreCase": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.github/.*\\.ya?ml$",
@@ -13879,91 +13938,106 @@
       "pattern": ".*/seeds?/.*\\.rb$",
       "icon": "railsseedfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/services?/.*\\.rb$",
       "icon": "railsservicefiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/serializers?/.*\\.rb$",
       "icon": "railsserializerfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/schemas?/.*\\.rb$",
       "icon": "railsschemafiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/routes?/[^/]*\\.rb$",
       "icon": "railsroutesfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/mailers?/.*\\.rb$",
       "icon": "railsmailerfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/jobs?/.*\\.rb$",
       "icon": "railsjobfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/helpers?/.*\\.rb$",
       "icon": "railshelperfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/fixtures?/.*\\.rb$",
       "icon": "railsfixturefiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/(factory|factories)/.*\\.rb$",
       "icon": "railsfactoryfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/(migrate|migrations?)/.*\\.rb$",
       "icon": "railsdbfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/config/.*\\.rb$",
       "icon": "rails",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/controllers?/.*\\.rb$",
       "icon": "railscontrollerfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/concerns?/.*\\.rb$",
       "icon": "railsconcernfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/channels?/.*\\.rb$",
       "icon": "railschannelfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "rails"
     },
     {
       "pattern": ".*/hooks/.*\\.sh",
@@ -13993,43 +14067,50 @@
       "pattern": ".*/(tests?|specs?)/.*\\.ts$",
       "icon": "testtsfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "tests"
     },
     {
       "pattern": ".*/(tests?|specs?)/.*\\.scala$",
       "icon": "testscalafiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "tests"
     },
     {
       "pattern": ".*/(tests?|specs?)/.*\\.rs$",
       "icon": "testrustfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "tests"
     },
     {
       "pattern": ".*/(tests?|specs?)/.*\\.haskell$",
       "icon": "testhaskellfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "tests"
     },
     {
       "pattern": ".*/(tests?|specs?)/.*\\.go$",
       "icon": "testgofiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "tests"
     },
     {
       "pattern": ".*/(tests?|specs?)/.*\\.dart$",
       "icon": "testdartfiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "tests"
     },
     {
       "pattern": ".*/(tests?|specs?)/.*\\.coffee$",
       "icon": "testcoffeefiles",
       "ignoreCase": true,
-      "path": true
+      "path": true,
+      "group": "tests"
     },
     {
       "pattern": ".*\\.github/.*\\.ya?ml$",
@@ -14182,6 +14263,12 @@
       "pattern": ".*\\.([cm]?js|es\\d)$",
       "icon": "js",
       "ignoreCase": true
+    },
+    {
+      "pattern": ".*\\.(css|tss)$",
+      "icon": "css2",
+      "ignoreCase": true,
+      "group": "css-alt"
     },
     {
       "pattern": ".*\\.(axf|elf|la|objdump|bsdiff|bin|dat|pak|db-journal)$",
@@ -16634,12 +16721,12 @@
     "exception": "ui__glyphs.expui.nodes.exception",
     "jvm-test": "ui__glyphs.expui.nodes.test",
     "runnable-mark": "ui__glyphs.expui.nodes.runnablemark",
+    "symlink-mark": "ui__glyphs.expui.nodes.symlink",
     "file": "ui__files.expui.filetypes.text",
     "file-unknown": "ui__files.expui.filetypes.unknown",
     "file-code": "ui__files.expui.filetypes.anytype",
     "file-text": "ui__files.expui.filetypes.text",
     "file-json": "ui__files.expui.filetypes.json",
-    "file-md": "ui__files.expui.filetypes.markdown",
     "file-image": "ui__files.expui.filetypes.image",
     "file-config": "ui__files.expui.filetypes.config",
     "file-js": "ui__files.expui.filetypes.javascript",
@@ -16676,7 +16763,6 @@
     "toolwindow-structure": "ui__icons.expui.toolwindows.structure",
     "toolwindow-hierarchy": "ui__icons.expui.toolwindows.hierarchy",
     "toolwindow-find": "ui__icons.expui.toolwindows.find",
-    "toolwindow-usages": "ui__icons.actions.findentirefile",
     "toolwindow-bookmarks": "ui__icons.expui.toolwindows.bookmarks",
     "toolwindow-commit": "ui__icons.expui.toolwindows.commit",
     "toolwindow-git": "ui__icons.expui.toolwindows.vcs",
@@ -16696,11 +16782,14 @@
     "toolwindow-build": "ui__icons.expui.toolwindows.build",
     "chevron-right": "ui__icons.expui.general.chevronright",
     "chevron-down": "ui__icons.expui.general.chevrondown",
+    "toolbar-expand": "ui__icons.expui.general.chevrondownlarge",
     "chevron-up": "ui__icons.expui.general.chevronup",
     "chevron-left": "ui__icons.expui.general.chevronleft",
     "close": "ui__icons.expui.general.close",
+    "message-close": "ui__icons.expui.windows.closeactive",
     "plus": "ui__icons.expui.general.add",
     "minus": "ui__icons.expui.general.remove",
+    "toolbar-unknown": "ui__icons.expui.toolbar.unknown",
     "more": "ui__icons.expui.general.morevertical",
     "more-horizontal": "ui__icons.expui.general.morehorizontal",
     "search": "ui__icons.expui.general.search",
@@ -16713,13 +16802,17 @@
     "new-line": "ui__icons.expui.inline.newline",
     "search-history": "ui__icons.expui.inline.searchhistory",
     "filter": "ui__icons.expui.general.filter",
+    "group-by": "ui__icons.actions.groupby",
     "refresh": "ui__icons.expui.general.refresh",
     "settings": "ui__icons.expui.general.settings",
     "layout": "ui__icons.expui.general.layout",
     "split": "ui__icons.expui.general.splitvertically",
     "split-horizontal": "ui__icons.expui.general.splithorizontally",
     "editor-only": "ui__icons.expui.general.editoronly",
+    "swap-panels": "ui__icons.expui.actions.swappanels",
+    "external-tools": "ui__icons.general.externaltools",
     "editor-preview": "ui__icons.expui.general.editorpreview",
+    "preview-details": "ui__icons.expui.general.previewhorizontally",
     "preview-only": "ui__icons.expui.general.previewonly",
     "maximize": "ui__icons.expui.image.fitcontent",
     "minimize": "ui__icons.expui.general.openintoolwindow",
@@ -16728,6 +16821,7 @@
     "eye": "ui__icons.expui.general.show",
     "show-read-access": "ui__icons.expui.actions.showreadaccess",
     "show-write-access": "ui__icons.expui.actions.showwriteaccess",
+    "show-import-statements": "ui__icons.expui.actions.showimportstatements",
     "lock": "ui__icons.expui.general.locked",
     "scratches": "ui__icons.expui.filetypes.scratches",
     "external-link": "ui__icons.expui.ide.externallink",
@@ -16746,6 +16840,7 @@
     "arrow-right": "ui__icons.expui.general.right",
     "arrow-up": "ui__icons.expui.general.up",
     "arrow-down": "ui__icons.expui.general.down",
+    "scroll-to-end": "ui__icons.expui.general.scrolldown",
     "undo": "ui__icons.expui.general.undo",
     "redo": "ui__icons.expui.general.redo",
     "list": "ui__icons.expui.general.listfiles",
@@ -16759,6 +16854,7 @@
     "clock": "ui__icons.expui.general.history",
     "bell": "ui__icons.expui.toolwindows.notifications",
     "database": "ui__glyphs.expui.nodes.datatables",
+    "general-import": "ui__icons.expui.general.import",
     "structure": "ui__icons.expui.toolwindows.structure",
     "hierarchy": "ui__icons.expui.toolwindows.hierarchy",
     "terminal": "ui__icons.expui.toolwindows.terminal",
@@ -16770,11 +16866,18 @@
     "info": "ui__icons.expui.status.info",
     "success": "ui__icons.expui.status.success",
     "run": "ui__icons.expui.run.run",
+    "test-passed": "ui__icons.expui.run.testpassed",
+    "test-failed": "ui__icons.expui.run.testfailed",
+    "test-ignored": "ui__icons.expui.run.testignored",
+    "test-pending": "ui__icons.expui.run.testnotrunyet",
+    "test-show-passed": "ui__icons.expui.run.showpassed",
+    "test-show-ignored": "ui__icons.expui.run.showignored",
+    "test-sort": "ui__icons.expui.runconfigurations.sortbyduration",
     "debug": "ui__icons.expui.run.debug",
     "run-coverage": "ui__icons.expui.run.runwithcoverage",
     "profile": "ui__icons.expui.run.profile",
-    "toolwindow-coverage": "ui__icons.expui.toolwindows.coverage",
     "toolwindow-profiler": "ui__icons.expui.toolwindows.profiler",
+    "gutter-navigate": "ui__icons.expui.general.autoscrolltosource",
     "gutter-run": "ui__icons.expui.gutter.run",
     "gutter-run-all": "ui__icons.expui.actions.runall",
     "gutter-run-passed": "ui__icons.expui.gutter.runsuccess",
@@ -16783,8 +16886,13 @@
     "gutter-implementing": "ui__icons.expui.gutter.implementingmethod",
     "gutter-overridden": "ui__icons.expui.gutter.overridenmethod",
     "gutter-overriding": "ui__icons.expui.gutter.overridingmethod",
+    "gutter-recursive": "ui__icons.expui.gutter.recursivemethod",
+    "gutter-lambda": "ui__icons.expui.gutter.implementingfunctionalinterface",
+    "gutter-javadoc-read": "ui__icons.expui.gutter.javadocread",
+    "gutter-javadoc-edit": "ui__icons.expui.gutter.javadocedit",
     "stop": "ui__icons.expui.run.stop",
     "rerun": "ui__icons.expui.run.rerun",
+    "rerun-automatically": "ui__icons.expui.actions.rerunautomatically",
     "rerun-filled": "ui__icons.expui.run.rerun_stroke",
     "restart-debug": "ui__icons.expui.run.restartdebug",
     "restart-debug-filled": "ui__icons.expui.run.restartdebug_stroke",
@@ -16810,6 +16918,7 @@
     "breakpoint-exception": "ui__icons.expui.breakpoints.breakpointexception",
     "mute-breakpoint": "ui__icons.expui.run.mutebreakpoints",
     "view-breakpoints": "ui__icons.expui.run.viewbreakpoints",
+    "heap-snapshot": "ui__icons.expui.actions.profilememory",
     "build-task-group": "ui__icons.expui.build.taskgroup",
     "build-offline": "ui__icons.expui.build.toggleofflinemode",
     "build-dependencies": "ui__icons.expui.build.dependencyanalyzer",
@@ -16824,10 +16933,13 @@
     "git-pull": "ui__icons.expui.vcs.update",
     "git-push": "ui__icons.expui.vcs.push",
     "git-fetch": "ui__icons.expui.vcs.fetch",
+    "git-merge": "ui__icons.expui.vcs.merge",
     "vcs-incoming": "ui__icons.expui.vcs.changesupdate-12x12",
     "vcs-outgoing": "ui__icons.expui.vcs.changespush-12x12",
     "diff": "ui__icons.expui.vcs.diff",
     "revert": "ui__icons.expui.vcs.revert",
+    "patch": "ui__icons.expui.vcs.patch",
+    "cherry-pick": "ui__icons.expui.vcs.cherrypick",
     "diff-apply-left": "ui__icons.expui.diff.applynotconflictsleft",
     "diff-apply-all": "ui__icons.expui.diff.applynotconflicts",
     "diff-apply-right": "ui__icons.expui.diff.applynotconflictsright",
@@ -16838,6 +16950,9 @@
     "diff-magic": "ui__icons.expui.diff.magicresolve-14x14",
     "diff-magic-toolbar": "ui__icons.expui.diff.magicresolvetoolbar",
     "diff-remove": "ui__icons.expui.diff.remove-14x14",
+    "diff-checkbox": "ui__icons.expui.diff.guttercheckbox-14x14",
+    "diff-checkbox-selected": "ui__icons.expui.diff.guttercheckboxselected-14x14",
+    "diff-checkbox-indeterminate": "ui__icons.expui.diff.guttercheckboxindeterminate-14x14",
     "diff-revert": "ui__icons.expui.diff.revert-14x14",
     "shelve": "ui__icons.expui.vcs.shelve",
     "unshelve": "ui__icons.expui.vcs.unshelve",
@@ -16859,6 +16974,258 @@
     "variable": "ui__glyphs.expui.nodes.variable"
   },
   "folderOpen": "folder_open__folder",
+  "roleFolderNames": [
+    "folder-source",
+    "folder-test",
+    "folder-resources",
+    "folder-test-resources",
+    "folder-generated-source",
+    "folder-generated-test",
+    "folder-excluded",
+    "folder-compiled",
+    "folder-javadoc",
+    "folder-library",
+    "folder-github",
+    "package",
+    "module"
+  ],
+  "groups": [
+    {
+      "id": "tests",
+      "name": "Test files",
+      "enabled": true,
+      "icon": "testjs"
+    },
+    {
+      "id": "nest",
+      "name": "NestJS",
+      "enabled": true,
+      "icon": "nest"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "enabled": true,
+      "icon": "nextjs"
+    },
+    {
+      "id": "rails",
+      "name": "Rails",
+      "enabled": true,
+      "icon": "rails"
+    },
+    {
+      "id": "redux",
+      "name": "Redux",
+      "enabled": true,
+      "icon": "redux-store"
+    },
+    {
+      "id": "ngrx",
+      "name": "NgRx",
+      "enabled": true,
+      "icon": "ngrx-state"
+    },
+    {
+      "id": "recoil",
+      "name": "Recoil",
+      "enabled": true,
+      "icon": "recoil"
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "enabled": true,
+      "icon": "angular2"
+    },
+    {
+      "id": "angularjs",
+      "name": "AngularJS",
+      "enabled": true,
+      "icon": "angularjs"
+    },
+    {
+      "id": "css-alt",
+      "name": "CSS, alternative",
+      "enabled": true,
+      "icon": "css2"
+    }
+  ],
+  "choices": [
+    {
+      "id": "folder-color",
+      "name": "Folder colour",
+      "default": "accent",
+      "options": [
+        {
+          "id": "accent",
+          "name": "Accent",
+          "icon": "folder__folder"
+        },
+        {
+          "id": "blue-grey",
+          "name": "Blue grey",
+          "icon": "folder-color__blue-grey",
+          "folder": "folder-color__blue-grey",
+          "folderExpanded": "folder-color__blue-grey-open",
+          "folderOpen": "folder-color__blue-grey-open"
+        },
+        {
+          "id": "blue",
+          "name": "Blue",
+          "icon": "folder-color__blue",
+          "folder": "folder-color__blue",
+          "folderExpanded": "folder-color__blue-open",
+          "folderOpen": "folder-color__blue-open"
+        },
+        {
+          "id": "teal",
+          "name": "Teal",
+          "icon": "folder-color__teal",
+          "folder": "folder-color__teal",
+          "folderExpanded": "folder-color__teal-open",
+          "folderOpen": "folder-color__teal-open"
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "icon": "folder-color__green",
+          "folder": "folder-color__green",
+          "folderExpanded": "folder-color__green-open",
+          "folderOpen": "folder-color__green-open"
+        },
+        {
+          "id": "amber",
+          "name": "Amber",
+          "icon": "folder-color__amber",
+          "folder": "folder-color__amber",
+          "folderExpanded": "folder-color__amber-open",
+          "folderOpen": "folder-color__amber-open"
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "icon": "folder-color__orange",
+          "folder": "folder-color__orange",
+          "folderExpanded": "folder-color__orange-open",
+          "folderOpen": "folder-color__orange-open"
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "icon": "folder-color__red",
+          "folder": "folder-color__red",
+          "folderExpanded": "folder-color__red-open",
+          "folderOpen": "folder-color__red-open"
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "icon": "folder-color__purple",
+          "folder": "folder-color__purple",
+          "folderExpanded": "folder-color__purple-open",
+          "folderOpen": "folder-color__purple-open"
+        }
+      ]
+    },
+    {
+      "id": "arrows",
+      "name": "Arrows style",
+      "default": "default",
+      "options": [
+        {
+          "id": "default",
+          "name": "Default",
+          "icon": "ui__icons.expui.general.chevronright"
+        },
+        {
+          "id": "material",
+          "name": "Material",
+          "icon": "arrow__material-right",
+          "overrides": {
+            "chevron-right": "arrow__material-right",
+            "chevron-down": "arrow__material-down"
+          }
+        },
+        {
+          "id": "darcula",
+          "name": "Darcula",
+          "icon": "arrow__darcula-right",
+          "overrides": {
+            "chevron-right": "arrow__darcula-right",
+            "chevron-down": "arrow__darcula-down"
+          }
+        },
+        {
+          "id": "plus-minus",
+          "name": "Plus-Minus",
+          "icon": "arrow__plus-minus-right",
+          "overrides": {
+            "chevron-right": "arrow__plus-minus-right",
+            "chevron-down": "arrow__plus-minus-down"
+          }
+        },
+        {
+          "id": "arrows",
+          "name": "Arrows",
+          "icon": "arrow__arrows-right",
+          "overrides": {
+            "chevron-right": "arrow__arrows-right",
+            "chevron-down": "arrow__arrows-down"
+          }
+        }
+      ]
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "default": "angular",
+      "options": [
+        {
+          "id": "angular",
+          "name": "Angular",
+          "icon": "angular2",
+          "groups": [
+            "angular"
+          ]
+        },
+        {
+          "id": "angularjs",
+          "name": "AngularJS",
+          "icon": "angularjs",
+          "groups": [
+            "angularjs"
+          ]
+        },
+        {
+          "id": "none",
+          "name": "None",
+          "icon": "typescript"
+        }
+      ]
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "default": "default",
+      "options": [
+        {
+          "id": "default",
+          "name": "Default",
+          "icon": "css"
+        },
+        {
+          "id": "alternative",
+          "name": "Alternative",
+          "icon": "css2",
+          "groups": [
+            "css-alt"
+          ]
+        }
+      ]
+    }
+  ],
+  "accent": true,
   "settings": [
     {
       "title": "File and folder icons",
@@ -16886,8 +17253,82 @@
           "hint": "Classes, methods and other code elements"
         },
         {
+          "option": "fileIconsForCode",
+          "label": "Show file icons for Java and Kotlin classes",
+          "hint": "The class kind becomes a small badge on the icon"
+        },
+        {
           "option": "hollowFolders",
           "label": "Use open icons for folders containing an open file"
+        }
+      ]
+    },
+    {
+      "title": "Colours",
+      "items": [
+        {
+          "option": "choice",
+          "choice": "folder-color",
+          "presentation": "radio"
+        },
+        {
+          "option": "accent",
+          "label": "Custom accent colour",
+          "hint": "Folders and tree arrows drawn in the accent colour",
+          "default": "#80CBC4"
+        },
+        {
+          "option": "monochrome",
+          "label": "Monochrome icons",
+          "default": "#546E7A"
+        }
+      ]
+    },
+    {
+      "title": "Tree arrows",
+      "items": [
+        {
+          "option": "choice",
+          "choice": "arrows",
+          "label": "Arrows style",
+          "presentation": "radio",
+          "hint": "Also used by menus and drop-down lists"
+        }
+      ]
+    },
+    {
+      "title": "Icon packs",
+      "items": [
+        {
+          "option": "groups",
+          "columns": 2,
+          "label": "Framework icons"
+        },
+        {
+          "option": "choice",
+          "choice": "angular",
+          "presentation": "radio"
+        },
+        {
+          "option": "choice",
+          "choice": "css",
+          "label": "CSS icon",
+          "presentation": "radio"
+        }
+      ]
+    },
+    {
+      "title": "Size",
+      "items": [
+        {
+          "option": "iconSize",
+          "label": "Custom icon size",
+          "default": 16
+        },
+        {
+          "option": "rowHeight",
+          "label": "Custom row height",
+          "default": 24
         }
       ]
     }

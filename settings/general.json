@@ -3,8 +3,56 @@
     "pathIcons": {
       "type": "boolean",
       "title": "Icons by folder",
-      "description": "Gives files icons that depend on the folder they are in, as Atom Material does (tests, mocks, Redux, i18n, config folders, …). OpenIDEA shows these icons with any icon theme, so turn this off when you use another one.",
+      "description": "Gives files icons that depend on the folder they are in, as Atom Material does (tests, mocks, Redux, i18n, config folders, \u2026). OpenIDEA shows these icons with any icon theme, so turn this off when you use another one.",
       "default": true
+    },
+    "pathIconPacks": {
+      "type": "array",
+      "title": "Icon packs by folder",
+      "description": "Packs whose folder rules are used. Turn a pack off here as well when you turn it off in the icon theme's settings.",
+      "presentation": "checkbox-list",
+      "items": {
+        "type": "string",
+        "enum": [
+          "tests",
+          "redux",
+          "ngrx",
+          "recoil"
+        ],
+        "enumOptions": [
+          {
+            "value": "tests",
+            "label": "Test files",
+            "icon": "icons/files/testjsfiles.svg",
+            "iconDark": "icons/files/testjsfiles_dark.svg"
+          },
+          {
+            "value": "redux",
+            "label": "Redux",
+            "icon": "icons/files/redux-store-files.svg"
+          },
+          {
+            "value": "ngrx",
+            "label": "NgRx",
+            "icon": "icons/files/ngrx-state-files.svg"
+          },
+          {
+            "value": "recoil",
+            "label": "Recoil",
+            "icon": "icons/files/recoilfiles.svg"
+          }
+        ]
+      },
+      "default": [
+        "tests",
+        "redux",
+        "ngrx",
+        "recoil"
+      ],
+      "when": {
+        "key": "pathIcons",
+        "equals": true
+      }
     }
   }
 }
