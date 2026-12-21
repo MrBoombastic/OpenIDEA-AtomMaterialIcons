@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { literalExtensions, associationRules, cleanSvg } from './convert_atom_material.mjs';
+import { darken, contrast, lightVariant, LIGHT_BACKGROUNDS, MIN_CONTRAST } from './light_variants.mjs';
 
 assert.deepEqual(literalExtensions(String.raw`.*\.(ts|tsx)$`), ['ts', 'tsx']);
 assert.deepEqual(literalExtensions(String.raw`.*\.rs$`), ['rs']);
@@ -15,6 +16,14 @@ assert.equal(cleanSvg('<svg xmlns="http://www.w3.org/2000/svg" width="16" fill="
 assert.equal(cleanSvg('<svg viewBox="0 0 1 1"><path d="M0 0"/></svg>'), '<svg viewBox="0 0 1 1"><g fill="#6C707E"><path d="M0 0"/></g></svg>');
 assert.equal(cleanSvg('<svg viewBox="0 0 1 1"><path fill="red" d="M0 0"/></svg>'), '<svg viewBox="0 0 1 1"><path fill="red" d="M0 0"/></svg>');
 assert.deepEqual(associationRules('<regex icon="a\n\tb" pattern="&#10;"/>'), [{ icon: 'a  b', pattern: '\n' }]);
+
+for (const color of ['#FFEB3B', '#FC0', '#91B859', '#FF5370', '#80CBC4']) {
+  for (const bg of LIGHT_BACKGROUNDS) assert.ok(contrast(darken(color), bg) >= MIN_CONTRAST, `${color} on ${bg}`);
+}
+assert.equal(darken('#6C707E'), '#6C707E');
+assert.equal(lightVariant('<svg><g fill="#6C707E"><path/></g></svg>'), null);
+assert.equal(lightVariant('<svg><g fill="#FFEB3B" data-themed="true"><path/></g></svg>'), null);
+assert.equal(lightVariant('<svg><path fill="#fff"/><path style="fill:#FC0"/></svg>'), '<svg><path fill="#fff"/><path style="fill:#A38300"/></svg>');
 
 const root = new URL('../', import.meta.url);
 const theme = JSON.parse(readFileSync(new URL('icons/theme.json', root)));
@@ -80,4 +89,20 @@ for (const [group, pattern] of [['angularjs', /component/], ['css-alt', /css/]])
 const src = patterns.find(rule => rule.target === 'folder' && rule.regex.test('src'));
 assert.equal(src.icon, 'folder__src');
 assert.equal(src.openIcon, 'folder_open__src');
+// Light-theme UI variants: darker light SVG, the untouched Atom SVG for dark themes, readable on light surfaces.
+const lightUi = theme.choices.find(choice => choice.id === 'light-ui');
+assert.equal(lightUi.default, 'darker');
+const darker = lightUi.options.find(option => option.id === 'darker').overrides;
+assert.ok(Object.keys(darker).length > 100);
+for (const [name, id] of Object.entries(darker)) {
+  const { light, dark } = definitions[id];
+  assert.equal(definitions[theme.overrides[name]], dark, name);
+  assert.equal(lightVariant(readFileSync(new URL(light, root), 'utf8')), null, `${light} still too light`);
+}
+assert.equal(darker['more-horizontal'], 'ui-light__icons.expui.general.morehorizontal');
+assert.ok(!darker['chevron-right'] && !darker['chevron-down'], 'the arrows choice owns the chevrons');
+for (const name of ['file-js', 'folder-source', 'class', 'module']) assert.ok(!darker[name], `${name} keeps Atom colours`);
+for (const path of new Set(Object.values(definitions).flatMap(d => (typeof d === 'string' ? [d] : Object.values(d))))) {
+  assert.ok(!readFileSync(new URL(path, root), 'utf8').includes('<metadata'), `${path} has metadata`);
+}
 console.log(`OK: ${Object.keys(definitions).length} assets, ${patterns.length} regexes, common file/folder mappings`);

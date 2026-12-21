@@ -4,6 +4,7 @@ import { basename, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { unzipSync } from 'fflate';
 import { SaxesParser } from 'saxes';
+import { lightVariant } from './light_variants.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 
@@ -340,6 +341,38 @@ function folderColorChoice(archive, definitions) {
   return { id: 'folder-color', name: 'Folder colour', default: 'accent', options };
 }
 
+// "UI icons on light themes": Atom Material's bright single-colour UI icons get darker light-theme variants
+// (tools/light_variants.mjs), so they stay readable on light surfaces; dark themes keep the originals. A choice, so
+// the original colours remain one click away. Left out: icons another choice replaces (the tree arrows), and
+// file type and node icons (folders, symbols), which sit next to Atom Material's file icons in trees and keep
+// their colours like them.
+const LIGHT_UI_SKIPPED = /\/(nodes|fileTypes)\//i;
+function lightUiChoice(definitions, overrides, taken) {
+  const choiceOverrides = {};
+  const made = new Map();
+  for (const [name, iconId] of Object.entries(overrides)) {
+    const definition = definitions[iconId];
+    if (taken.has(name) || typeof definition !== 'string' || LIGHT_UI_SKIPPED.test(definition) || /^(file|folder)-/.test(name)) continue;
+    if (!made.has(iconId)) {
+      const variant = lightVariant(readFileSync(resolve(root, definition), 'utf8'));
+      if (variant) {
+        const lightId = iconId.replace(/^ui__/, 'ui-light__');
+        const destination = definition.replace(/^icons\/ui\//, 'icons/ui-light/');
+        addIcon(definitions, lightId, destination, variant);
+        definitions[lightId] = { light: destination, dark: definition };
+      }
+      made.set(iconId, variant ? iconId.replace(/^ui__/, 'ui-light__') : null);
+    }
+    if (made.get(iconId)) choiceOverrides[name] = made.get(iconId);
+  }
+  const preview = 'more-horizontal';
+  assert.ok(choiceOverrides[preview], preview);
+  return { id: 'light-ui', name: 'UI icons on light themes', default: 'darker', options: [
+    { id: 'darker', name: 'Darker shades', icon: choiceOverrides[preview], overrides: choiceOverrides },
+    { id: 'original', name: 'Atom Material colours', icon: overrides[preview] },
+  ] };
+}
+
 function convert(jar) {
   const definitions = Object.create(null);
   const sourceIds = new Map();
@@ -428,6 +461,8 @@ function convert(jar) {
   const roleFolderNames = FOLDER_ROLES.filter(role => Object.hasOwn(overrides, role) || NAMED_ROLES.has(role));
   const arrows = arrowChoice(archive, definitions, overrides);
   const folderColor = folderColorChoice(archive, definitions);
+  const lightUi = lightUiChoice(definitions, overrides,
+    new Set(arrows.options.flatMap(option => Object.keys(option.overrides ?? {}))));
   const pack = key => ICON_PACKS[key].id;
   const groups = Object.values(ICON_PACKS).map(({ id, name, icon }) => ({ id, name, enabled: true, icon }));
   const theme = {
@@ -438,6 +473,7 @@ function convert(jar) {
     choices: [
       folderColor,
       arrows,
+      lightUi,
       { id: 'angular', name: 'Angular', default: 'angular', options: [
         { id: 'angular', name: 'Angular', icon: 'angular2', groups: [pack('ANGULAR2')] },
         { id: 'angularjs', name: 'AngularJS', icon: 'angularjs', groups: [pack('ANGULAR')] },
@@ -462,6 +498,8 @@ function convert(jar) {
         { option: 'choice', choice: folderColor.id, presentation: 'radio' },
         { option: 'accent', label: 'Custom accent colour', hint: 'Folders and tree arrows drawn in the accent colour', default: '#80CBC4' },
         { option: 'monochrome', label: 'Monochrome icons', default: '#546E7A' },
+        { option: 'choice', choice: lightUi.id, presentation: 'radio',
+          hint: 'Bright tool window, toolbar and run icons in darker shades so they stay readable on light themes. Dark themes are unchanged.' },
       ] },
       { title: 'Tree arrows', items: [
         { option: 'choice', choice: arrows.id, label: 'Arrows style', presentation: 'radio',
@@ -517,6 +555,7 @@ function convert(jar) {
     .map(([key, value]) => [key, Object.keys(value).length])), null, 2));
   console.log('Oversized SVGs skipped:', skipped.join(', '));
   console.log('Unsupported source patterns (matched by the plugin by path):', Object.keys(unsupported).length);
+  console.log('Light-theme UI variants:', Object.keys(lightUi.options[0].overrides).length, 'overrides');
   console.log('Role folders with named icons:', roleFolderNames.join(', '));
   console.log('Icon packs:', groups.map(group => `${group.id} (${patterns.filter(rule => rule.group === group.id).length})`).join(', '));
   console.log('Path rules:', pathIcons.rules.length, 'with', pathIcons.icons.length, 'icons; globs:', pathIcons.globs.join(' '));

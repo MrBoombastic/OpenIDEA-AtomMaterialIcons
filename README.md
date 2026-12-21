@@ -13,7 +13,7 @@ Install `mrboombastic.atom-material-icons-1.3.0.oiplugin` from disk in OpenIDEA'
 The theme's settings page (**Settings › Plugins › Atom Material Icons › Settings…**) follows Atom Material's own settings:
 
 - **File and folder icons:** show or hide file, folder, UI and symbol icons; show file icons for Java and Kotlin classes (the class kind becomes a small badge); open icons for folders containing an open file (**Hollow folders**).
-- **Colours:** the generic folder in the accent colour (Atom Material's look) or one of 8 fixed colours; a custom accent colour for folders and tree arrows; monochrome icons.
+- **Colours:** the generic folder in the accent colour (Atom Material's look) or one of 8 fixed colours; a custom accent colour for folders and tree arrows; monochrome icons; darker shades of the bright UI icons on light themes (on by default, can be switched back to Atom Material's colours).
 - **Tree arrows:** Default, Material, Darcula, Plus-Minus or Arrows. OpenIDEA uses the same chevrons in menus and drop-down lists, so those change too.
 - **Icon packs:** Atom Material's packs as checkboxes (Tests, NestJS, Next.js, Rails, Redux, NgRx, Recoil, all on by default), Angular or AngularJS icons (Angular by default, as in Atom Material) and the alternative purple CSS icon.
 - **Size:** custom icon size and row height.
@@ -38,7 +38,7 @@ Some Atom Material rules depend on the folder a file is in, for example Java fil
 
 | Port version | Based on Atom Material Icons | Tested with OpenIDEA | Included | Missing from the original |
 | --- | --- | --- | --- | --- |
-| **1.3.0** | **210.0.2** | **0.1.62** | Same as 1.2.0, plus named icons for role folders, icon packs, Angular/AngularJS and CSS choices, folder colours, arrow styles, accent, monochrome, size settings, file icons for code, 28 more UI icons | Koka icons, UI icons without an OpenIDEA counterpart, custom associations, type-based matching |
+| **1.3.0** | **210.0.2** | **0.1.62** | Same as 1.2.0, plus named icons for role folders, icon packs, Angular/AngularJS and CSS choices, folder colours, arrow styles, accent, monochrome, size settings, file icons for code, 28 more UI icons, readable UI icons on light themes | Koka icons, UI icons without an OpenIDEA counterpart, custom associations, type-based matching |
 | **1.2.0** | **210.0.2** | **0.1.45** | Same as 1.1.0, plus the 44 folder-based and other rules OpenIDEA's icon themes refuse, matched by the plugin | Koka icons, UI icons without an OpenIDEA counterpart, IntelliJ-specific settings and type-based matching |
 | **1.1.0** | **210.0.2** | **0.1.38** | Same as 1.0.1, plus 241 UI icon replacements (tool windows, actions, file types, symbols) | Koka icons, 44 file regexes, UI icons without an OpenIDEA counterpart, IntelliJ-specific settings and type-based matching |
 | **1.0.1** | **210.0.2** | **0.1.38** | Same as 1.0.0, plus Svelte file icons | Same as 1.0.0 |
@@ -58,6 +58,7 @@ One source rule can produce several extension or name mappings, so these counts 
 - **44 file regexes:** OpenIDEA's icon themes reject them ([patterns and reasons](tools/unsupported-patterns.json)). Since 1.2.0 the plugin matches them itself, see [Icons by folder](#icons-by-folder). The Renovate regex uses a lookahead, so the plugin uses an equivalent rewrite (`PATH_RULE_FIXES` in [the converter](tools/convert_atom_material.mjs)).
 - **Koka:** both `koka.svg` and `koka_dark.svg` exceed OpenIDEA's 64 KiB limit per SVG.
 - **UI icons:** OpenIDEA can only replace icons it has a name for. Many of its 706 icons have no Atom Material replacement at that path (OpenIDEA's own icons, Kotlin, Gradle, Maven, GitHub and some file types), so they stay as they are. The checkbox tick is also left alone, because a fixed-colour tick isn't visible on the accent-coloured box. The original's 505 settings-page SVGs are not used.
+- **UI icons on light themes:** Atom Material draws most tool window, toolbar and run icons in one bright colour, also on light themes, where some (the yellow "…" dots, Structure) are hard to see. By default this port gives 145 of them a darker shade of the same hue on light themes, reaching 3:1 contrast on OpenIDEA's light toolbar (`tools/light_variants.mjs`); dark themes and file, folder and symbol icons are unchanged. *Settings › Colours › UI icons on light themes › Atom Material colours* restores the original look.
 - **Type-based icons:** IntelliJ file-type and PSI rules are not ported, so OpenIDEA uses its own icons in those places.
 - **Folder state:** open icons follow OpenIDEA's **Hollow folders** setting, rather than IntelliJ's folder-state rules. Expanded folders without a matching rule use a generic icon.
 - **Customization:** Atom Material's settings are mapped to OpenIDEA's icon theme options (see [Install](#install)). Custom associations, per-rule switches, custom folder/icon colours per rule and the "None" arrow style are not ported. Icon packs are not switched on by the project's dependencies, as in IntelliJ: they are on by default. Rules marked `defaultState="false"` in the original are included if supported.

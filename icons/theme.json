@@ -2954,7 +2954,567 @@
     "folder-color__red": "icons/folders-color/red.svg",
     "folder-color__red-open": "icons/folders-color/red-open.svg",
     "folder-color__purple": "icons/folders-color/purple.svg",
-    "folder-color__purple-open": "icons/folders-color/purple-open.svg"
+    "folder-color__purple-open": "icons/folders-color/purple-open.svg",
+    "ui-light__icons.expui.toolwindows.project": {
+      "light": "icons/ui-light/icons/expui/toolwindows/project.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/project.svg"
+    },
+    "ui-light__icons.expui.toolwindows.structure": {
+      "light": "icons/ui-light/icons/expui/toolwindows/structure.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/structure.svg"
+    },
+    "ui-light__icons.expui.toolwindows.bookmarks": {
+      "light": "icons/ui-light/icons/expui/toolwindows/bookmarks.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/bookmarks.svg"
+    },
+    "ui-light__icons.expui.toolwindows.vcs": {
+      "light": "icons/ui-light/icons/expui/toolwindows/vcs.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/vcs.svg"
+    },
+    "ui-light__icons.expui.toolwindows.debug": {
+      "light": "icons/ui-light/icons/expui/toolwindows/debug.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/debug.svg"
+    },
+    "ui-light__icons.expui.toolwindows.services": {
+      "light": "icons/ui-light/icons/expui/toolwindows/services.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/services.svg"
+    },
+    "ui-light__icons.toolwindows.toolwindowinspection": {
+      "light": "icons/ui-light/icons/toolwindows/toolWindowInspection.svg",
+      "dark": "icons/ui/icons/toolwindows/toolWindowInspection.svg"
+    },
+    "ui-light__icons.expui.toolwindows.toolwindowduplicates": {
+      "light": "icons/ui-light/icons/expui/toolwindows/toolWindowDuplicates.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/toolWindowDuplicates.svg"
+    },
+    "ui-light__icons.expui.toolwindows.gradle": {
+      "light": "icons/ui-light/icons/expui/toolwindows/gradle.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/gradle.svg"
+    },
+    "ui-light__icons.expui.toolwindows.build": {
+      "light": "icons/ui-light/icons/expui/toolwindows/build.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/build.svg"
+    },
+    "ui-light__icons.expui.general.chevrondownlarge": {
+      "light": "icons/ui-light/icons/expui/general/chevronDownLarge.svg",
+      "dark": "icons/ui/icons/expui/general/chevronDownLarge.svg"
+    },
+    "ui-light__icons.expui.general.chevronup": {
+      "light": "icons/ui-light/icons/expui/general/chevronUp.svg",
+      "dark": "icons/ui/icons/expui/general/chevronUp.svg"
+    },
+    "ui-light__icons.expui.general.chevronleft": {
+      "light": "icons/ui-light/icons/expui/general/chevronLeft.svg",
+      "dark": "icons/ui/icons/expui/general/chevronLeft.svg"
+    },
+    "ui-light__icons.expui.general.close": {
+      "light": "icons/ui-light/icons/expui/general/close.svg",
+      "dark": "icons/ui/icons/expui/general/close.svg"
+    },
+    "ui-light__icons.expui.general.add": {
+      "light": "icons/ui-light/icons/expui/general/add.svg",
+      "dark": "icons/ui/icons/expui/general/add.svg"
+    },
+    "ui-light__icons.expui.general.remove": {
+      "light": "icons/ui-light/icons/expui/general/remove.svg",
+      "dark": "icons/ui/icons/expui/general/remove.svg"
+    },
+    "ui-light__icons.expui.general.morevertical": {
+      "light": "icons/ui-light/icons/expui/general/moreVertical.svg",
+      "dark": "icons/ui/icons/expui/general/moreVertical.svg"
+    },
+    "ui-light__icons.expui.general.morehorizontal": {
+      "light": "icons/ui-light/icons/expui/general/moreHorizontal.svg",
+      "dark": "icons/ui/icons/expui/general/moreHorizontal.svg"
+    },
+    "ui-light__icons.expui.general.search": {
+      "light": "icons/ui-light/icons/expui/general/search.svg",
+      "dark": "icons/ui/icons/expui/general/search.svg"
+    },
+    "ui-light__icons.expui.actions.replace": {
+      "light": "icons/ui-light/icons/expui/actions/replace.svg",
+      "dark": "icons/ui/icons/expui/actions/replace.svg"
+    },
+    "ui-light__icons.expui.inline.regex": {
+      "light": "icons/ui-light/icons/expui/inline/regex.svg",
+      "dark": "icons/ui/icons/expui/inline/regex.svg"
+    },
+    "ui-light__icons.expui.inline.matchcase": {
+      "light": "icons/ui-light/icons/expui/inline/matchCase.svg",
+      "dark": "icons/ui/icons/expui/inline/matchCase.svg"
+    },
+    "ui-light__icons.expui.inline.exactwords": {
+      "light": "icons/ui-light/icons/expui/inline/exactWords.svg",
+      "dark": "icons/ui/icons/expui/inline/exactWords.svg"
+    },
+    "ui-light__icons.expui.general.openintoolwindow": {
+      "light": "icons/ui-light/icons/expui/general/openInToolWindow.svg",
+      "dark": "icons/ui/icons/expui/general/openInToolWindow.svg"
+    },
+    "ui-light__icons.expui.inline.preservecase": {
+      "light": "icons/ui-light/icons/expui/inline/preserveCase.svg",
+      "dark": "icons/ui/icons/expui/inline/preserveCase.svg"
+    },
+    "ui-light__icons.expui.inline.newline": {
+      "light": "icons/ui-light/icons/expui/inline/newLine.svg",
+      "dark": "icons/ui/icons/expui/inline/newLine.svg"
+    },
+    "ui-light__icons.expui.inline.searchhistory": {
+      "light": "icons/ui-light/icons/expui/inline/searchHistory.svg",
+      "dark": "icons/ui/icons/expui/inline/searchHistory.svg"
+    },
+    "ui-light__icons.expui.general.filter": {
+      "light": "icons/ui-light/icons/expui/general/filter.svg",
+      "dark": "icons/ui/icons/expui/general/filter.svg"
+    },
+    "ui-light__icons.actions.groupby": {
+      "light": "icons/ui-light/icons/actions/groupBy.svg",
+      "dark": "icons/ui/icons/actions/groupBy.svg"
+    },
+    "ui-light__icons.expui.general.refresh": {
+      "light": "icons/ui-light/icons/expui/general/refresh.svg",
+      "dark": "icons/ui/icons/expui/general/refresh.svg"
+    },
+    "ui-light__icons.expui.general.layout": {
+      "light": "icons/ui-light/icons/expui/general/layout.svg",
+      "dark": "icons/ui/icons/expui/general/layout.svg"
+    },
+    "ui-light__icons.expui.general.splitvertically": {
+      "light": "icons/ui-light/icons/expui/general/splitVertically.svg",
+      "dark": "icons/ui/icons/expui/general/splitVertically.svg"
+    },
+    "ui-light__icons.expui.general.splithorizontally": {
+      "light": "icons/ui-light/icons/expui/general/splitHorizontally.svg",
+      "dark": "icons/ui/icons/expui/general/splitHorizontally.svg"
+    },
+    "ui-light__icons.expui.general.editoronly": {
+      "light": "icons/ui-light/icons/expui/general/editorOnly.svg",
+      "dark": "icons/ui/icons/expui/general/editorOnly.svg"
+    },
+    "ui-light__icons.expui.actions.swappanels": {
+      "light": "icons/ui-light/icons/expui/actions/swapPanels.svg",
+      "dark": "icons/ui/icons/expui/actions/swapPanels.svg"
+    },
+    "ui-light__icons.general.externaltools": {
+      "light": "icons/ui-light/icons/general/externalTools.svg",
+      "dark": "icons/ui/icons/general/externalTools.svg"
+    },
+    "ui-light__icons.expui.general.editorpreview": {
+      "light": "icons/ui-light/icons/expui/general/editorPreview.svg",
+      "dark": "icons/ui/icons/expui/general/editorPreview.svg"
+    },
+    "ui-light__icons.expui.general.previewhorizontally": {
+      "light": "icons/ui-light/icons/expui/general/previewHorizontally.svg",
+      "dark": "icons/ui/icons/expui/general/previewHorizontally.svg"
+    },
+    "ui-light__icons.expui.general.previewonly": {
+      "light": "icons/ui-light/icons/expui/general/previewOnly.svg",
+      "dark": "icons/ui/icons/expui/general/previewOnly.svg"
+    },
+    "ui-light__icons.expui.general.pin": {
+      "light": "icons/ui-light/icons/expui/general/pin.svg",
+      "dark": "icons/ui/icons/expui/general/pin.svg"
+    },
+    "ui-light__icons.expui.general.show": {
+      "light": "icons/ui-light/icons/expui/general/show.svg",
+      "dark": "icons/ui/icons/expui/general/show.svg"
+    },
+    "ui-light__icons.expui.actions.showreadaccess": {
+      "light": "icons/ui-light/icons/expui/actions/showReadAccess.svg",
+      "dark": "icons/ui/icons/expui/actions/showReadAccess.svg"
+    },
+    "ui-light__icons.expui.actions.showimportstatements": {
+      "light": "icons/ui-light/icons/expui/actions/showImportStatements.svg",
+      "dark": "icons/ui/icons/expui/actions/showImportStatements.svg"
+    },
+    "ui-light__icons.expui.general.locked": {
+      "light": "icons/ui-light/icons/expui/general/locked.svg",
+      "dark": "icons/ui/icons/expui/general/locked.svg"
+    },
+    "ui-light__icons.expui.general.collapseall": {
+      "light": "icons/ui-light/icons/expui/general/collapseAll.svg",
+      "dark": "icons/ui/icons/expui/general/collapseAll.svg"
+    },
+    "ui-light__icons.expui.general.expandall": {
+      "light": "icons/ui-light/icons/expui/general/expandAll.svg",
+      "dark": "icons/ui/icons/expui/general/expandAll.svg"
+    },
+    "ui-light__icons.expui.general.autoscrolltosource": {
+      "light": "icons/ui-light/icons/expui/general/autoscrollToSource.svg",
+      "dark": "icons/ui/icons/expui/general/autoscrollToSource.svg"
+    },
+    "ui-light__icons.expui.general.autoscrollfromsource": {
+      "light": "icons/ui-light/icons/expui/general/autoscrollFromSource.svg",
+      "dark": "icons/ui/icons/expui/general/autoscrollFromSource.svg"
+    },
+    "ui-light__icons.expui.objectbrowser.sortalphabetically": {
+      "light": "icons/ui-light/icons/expui/objectBrowser/sortAlphabetically.svg",
+      "dark": "icons/ui/icons/expui/objectBrowser/sortAlphabetically.svg"
+    },
+    "ui-light__icons.expui.general.paste": {
+      "light": "icons/ui-light/icons/expui/general/paste.svg",
+      "dark": "icons/ui/icons/expui/general/paste.svg"
+    },
+    "ui-light__icons.expui.general.cut": {
+      "light": "icons/ui-light/icons/expui/general/cut.svg",
+      "dark": "icons/ui/icons/expui/general/cut.svg"
+    },
+    "ui-light__icons.expui.general.delete": {
+      "light": "icons/ui-light/icons/expui/general/delete.svg",
+      "dark": "icons/ui/icons/expui/general/delete.svg"
+    },
+    "ui-light__icons.expui.general.edit": {
+      "light": "icons/ui-light/icons/expui/general/edit.svg",
+      "dark": "icons/ui/icons/expui/general/edit.svg"
+    },
+    "ui-light__icons.expui.general.left": {
+      "light": "icons/ui-light/icons/expui/general/left.svg",
+      "dark": "icons/ui/icons/expui/general/left.svg"
+    },
+    "ui-light__icons.expui.general.right": {
+      "light": "icons/ui-light/icons/expui/general/right.svg",
+      "dark": "icons/ui/icons/expui/general/right.svg"
+    },
+    "ui-light__icons.expui.general.up": {
+      "light": "icons/ui-light/icons/expui/general/up.svg",
+      "dark": "icons/ui/icons/expui/general/up.svg"
+    },
+    "ui-light__icons.expui.general.down": {
+      "light": "icons/ui-light/icons/expui/general/down.svg",
+      "dark": "icons/ui/icons/expui/general/down.svg"
+    },
+    "ui-light__icons.expui.general.scrolldown": {
+      "light": "icons/ui-light/icons/expui/general/scrollDown.svg",
+      "dark": "icons/ui/icons/expui/general/scrollDown.svg"
+    },
+    "ui-light__icons.expui.general.undo": {
+      "light": "icons/ui-light/icons/expui/general/undo.svg",
+      "dark": "icons/ui/icons/expui/general/undo.svg"
+    },
+    "ui-light__icons.expui.general.redo": {
+      "light": "icons/ui-light/icons/expui/general/redo.svg",
+      "dark": "icons/ui/icons/expui/general/redo.svg"
+    },
+    "ui-light__icons.expui.general.listfiles": {
+      "light": "icons/ui-light/icons/expui/general/listFiles.svg",
+      "dark": "icons/ui/icons/expui/general/listFiles.svg"
+    },
+    "ui-light__icons.expui.general.softwrap": {
+      "light": "icons/ui-light/icons/expui/general/softWrap.svg",
+      "dark": "icons/ui/icons/expui/general/softWrap.svg"
+    },
+    "ui-light__icons.expui.general.import": {
+      "light": "icons/ui-light/icons/expui/general/import.svg",
+      "dark": "icons/ui/icons/expui/general/import.svg"
+    },
+    "ui-light__icons.expui.bookmarks.bookmark": {
+      "light": "icons/ui-light/icons/expui/bookmarks/bookmark.svg",
+      "dark": "icons/ui/icons/expui/bookmarks/bookmark.svg"
+    },
+    "ui-light__icons.expui.status.error": {
+      "light": "icons/ui-light/icons/expui/status/error.svg",
+      "dark": "icons/ui/icons/expui/status/error.svg"
+    },
+    "ui-light__icons.expui.status.warning": {
+      "light": "icons/ui-light/icons/expui/status/warning.svg",
+      "dark": "icons/ui/icons/expui/status/warning.svg"
+    },
+    "ui-light__icons.expui.status.info": {
+      "light": "icons/ui-light/icons/expui/status/info.svg",
+      "dark": "icons/ui/icons/expui/status/info.svg"
+    },
+    "ui-light__icons.expui.status.success": {
+      "light": "icons/ui-light/icons/expui/status/success.svg",
+      "dark": "icons/ui/icons/expui/status/success.svg"
+    },
+    "ui-light__icons.expui.run.run": {
+      "light": "icons/ui-light/icons/expui/run/run.svg",
+      "dark": "icons/ui/icons/expui/run/run.svg"
+    },
+    "ui-light__icons.expui.run.testpassed": {
+      "light": "icons/ui-light/icons/expui/run/testPassed.svg",
+      "dark": "icons/ui/icons/expui/run/testPassed.svg"
+    },
+    "ui-light__icons.expui.run.testfailed": {
+      "light": "icons/ui-light/icons/expui/run/testFailed.svg",
+      "dark": "icons/ui/icons/expui/run/testFailed.svg"
+    },
+    "ui-light__icons.expui.run.testignored": {
+      "light": "icons/ui-light/icons/expui/run/testIgnored.svg",
+      "dark": "icons/ui/icons/expui/run/testIgnored.svg"
+    },
+    "ui-light__icons.expui.run.testnotrunyet": {
+      "light": "icons/ui-light/icons/expui/run/testNotRunYet.svg",
+      "dark": "icons/ui/icons/expui/run/testNotRunYet.svg"
+    },
+    "ui-light__icons.expui.run.showpassed": {
+      "light": "icons/ui-light/icons/expui/run/showPassed.svg",
+      "dark": "icons/ui/icons/expui/run/showPassed.svg"
+    },
+    "ui-light__icons.expui.run.showignored": {
+      "light": "icons/ui-light/icons/expui/run/showIgnored.svg",
+      "dark": "icons/ui/icons/expui/run/showIgnored.svg"
+    },
+    "ui-light__icons.expui.runconfigurations.sortbyduration": {
+      "light": "icons/ui-light/icons/expui/runConfigurations/sortByDuration.svg",
+      "dark": "icons/ui/icons/expui/runConfigurations/sortByDuration.svg"
+    },
+    "ui-light__icons.expui.run.debug": {
+      "light": "icons/ui-light/icons/expui/run/debug.svg",
+      "dark": "icons/ui/icons/expui/run/debug.svg"
+    },
+    "ui-light__icons.expui.run.profile": {
+      "light": "icons/ui-light/icons/expui/run/profile.svg",
+      "dark": "icons/ui/icons/expui/run/profile.svg"
+    },
+    "ui-light__icons.expui.toolwindows.profiler": {
+      "light": "icons/ui-light/icons/expui/toolwindows/profiler.svg",
+      "dark": "icons/ui/icons/expui/toolwindows/profiler.svg"
+    },
+    "ui-light__icons.expui.gutter.run": {
+      "light": "icons/ui-light/icons/expui/gutter/run.svg",
+      "dark": "icons/ui/icons/expui/gutter/run.svg"
+    },
+    "ui-light__icons.expui.actions.runall": {
+      "light": "icons/ui-light/icons/expui/actions/runAll.svg",
+      "dark": "icons/ui/icons/expui/actions/runAll.svg"
+    },
+    "ui-light__icons.expui.gutter.runsuccess": {
+      "light": "icons/ui-light/icons/expui/gutter/runSuccess.svg",
+      "dark": "icons/ui/icons/expui/gutter/runSuccess.svg"
+    },
+    "ui-light__icons.expui.gutter.runerror": {
+      "light": "icons/ui-light/icons/expui/gutter/runError.svg",
+      "dark": "icons/ui/icons/expui/gutter/runError.svg"
+    },
+    "ui-light__icons.expui.gutter.implementedmethod": {
+      "light": "icons/ui-light/icons/expui/gutter/implementedMethod.svg",
+      "dark": "icons/ui/icons/expui/gutter/implementedMethod.svg"
+    },
+    "ui-light__icons.expui.gutter.implementingmethod": {
+      "light": "icons/ui-light/icons/expui/gutter/implementingMethod.svg",
+      "dark": "icons/ui/icons/expui/gutter/implementingMethod.svg"
+    },
+    "ui-light__icons.expui.gutter.overridenmethod": {
+      "light": "icons/ui-light/icons/expui/gutter/overridenMethod.svg",
+      "dark": "icons/ui/icons/expui/gutter/overridenMethod.svg"
+    },
+    "ui-light__icons.expui.gutter.overridingmethod": {
+      "light": "icons/ui-light/icons/expui/gutter/overridingMethod.svg",
+      "dark": "icons/ui/icons/expui/gutter/overridingMethod.svg"
+    },
+    "ui-light__icons.expui.gutter.recursivemethod": {
+      "light": "icons/ui-light/icons/expui/gutter/recursiveMethod.svg",
+      "dark": "icons/ui/icons/expui/gutter/recursiveMethod.svg"
+    },
+    "ui-light__icons.expui.gutter.implementingfunctionalinterface": {
+      "light": "icons/ui-light/icons/expui/gutter/implementingFunctionalInterface.svg",
+      "dark": "icons/ui/icons/expui/gutter/implementingFunctionalInterface.svg"
+    },
+    "ui-light__icons.expui.gutter.javadocread": {
+      "light": "icons/ui-light/icons/expui/gutter/javadocRead.svg",
+      "dark": "icons/ui/icons/expui/gutter/javadocRead.svg"
+    },
+    "ui-light__icons.expui.gutter.javadocedit": {
+      "light": "icons/ui-light/icons/expui/gutter/javadocEdit.svg",
+      "dark": "icons/ui/icons/expui/gutter/javadocEdit.svg"
+    },
+    "ui-light__icons.expui.run.stop": {
+      "light": "icons/ui-light/icons/expui/run/stop.svg",
+      "dark": "icons/ui/icons/expui/run/stop.svg"
+    },
+    "ui-light__icons.expui.actions.rerunautomatically": {
+      "light": "icons/ui-light/icons/expui/actions/rerunAutomatically.svg",
+      "dark": "icons/ui/icons/expui/actions/rerunAutomatically.svg"
+    },
+    "ui-light__icons.expui.run.rerun_stroke": {
+      "light": "icons/ui-light/icons/expui/run/rerun_stroke.svg",
+      "dark": "icons/ui/icons/expui/run/rerun_stroke.svg"
+    },
+    "ui-light__icons.expui.run.restartdebug": {
+      "light": "icons/ui-light/icons/expui/run/restartDebug.svg",
+      "dark": "icons/ui/icons/expui/run/restartDebug.svg"
+    },
+    "ui-light__icons.expui.run.restartdebug_stroke": {
+      "light": "icons/ui-light/icons/expui/run/restartDebug_stroke.svg",
+      "dark": "icons/ui/icons/expui/run/restartDebug_stroke.svg"
+    },
+    "ui-light__icons.expui.run.stop_stroke": {
+      "light": "icons/ui-light/icons/expui/run/stop_stroke.svg",
+      "dark": "icons/ui/icons/expui/run/stop_stroke.svg"
+    },
+    "ui-light__icons.expui.run.resume": {
+      "light": "icons/ui-light/icons/expui/run/resume.svg",
+      "dark": "icons/ui/icons/expui/run/resume.svg"
+    },
+    "ui-light__icons.expui.run.pause": {
+      "light": "icons/ui-light/icons/expui/run/pause.svg",
+      "dark": "icons/ui/icons/expui/run/pause.svg"
+    },
+    "ui-light__icons.expui.run.stepout": {
+      "light": "icons/ui-light/icons/expui/run/stepOut.svg",
+      "dark": "icons/ui/icons/expui/run/stepOut.svg"
+    },
+    "ui-light__icons.expui.run.runtocursor": {
+      "light": "icons/ui-light/icons/expui/run/runToCursor.svg",
+      "dark": "icons/ui/icons/expui/run/runToCursor.svg"
+    },
+    "ui-light__icons.expui.run.showcurrentframe": {
+      "light": "icons/ui-light/icons/expui/run/showCurrentFrame.svg",
+      "dark": "icons/ui/icons/expui/run/showCurrentFrame.svg"
+    },
+    "ui-light__icons.expui.run.restartframe": {
+      "light": "icons/ui-light/icons/expui/run/restartFrame.svg",
+      "dark": "icons/ui/icons/expui/run/restartFrame.svg"
+    },
+    "ui-light__icons.expui.run.attachtoprocess": {
+      "light": "icons/ui-light/icons/expui/run/attachToProcess.svg",
+      "dark": "icons/ui/icons/expui/run/attachToProcess.svg"
+    },
+    "ui-light__icons.expui.run.evaluateexpression": {
+      "light": "icons/ui-light/icons/expui/run/evaluateExpression.svg",
+      "dark": "icons/ui/icons/expui/run/evaluateExpression.svg"
+    },
+    "ui-light__icons.expui.breakpoints.breakpoint": {
+      "light": "icons/ui-light/icons/expui/breakpoints/breakpoint.svg",
+      "dark": "icons/ui/icons/expui/breakpoints/breakpoint.svg"
+    },
+    "ui-light__icons.expui.breakpoints.breakpointdisabled": {
+      "light": "icons/ui-light/icons/expui/breakpoints/breakpointDisabled.svg",
+      "dark": "icons/ui/icons/expui/breakpoints/breakpointDisabled.svg"
+    },
+    "ui-light__icons.expui.breakpoints.breakpointmuted": {
+      "light": "icons/ui-light/icons/expui/breakpoints/breakpointMuted.svg",
+      "dark": "icons/ui/icons/expui/breakpoints/breakpointMuted.svg"
+    },
+    "ui-light__icons.expui.breakpoints.breakpointmethod": {
+      "light": "icons/ui-light/icons/expui/breakpoints/breakpointMethod.svg",
+      "dark": "icons/ui/icons/expui/breakpoints/breakpointMethod.svg"
+    },
+    "ui-light__icons.expui.breakpoints.breakpointfield": {
+      "light": "icons/ui-light/icons/expui/breakpoints/breakpointField.svg",
+      "dark": "icons/ui/icons/expui/breakpoints/breakpointField.svg"
+    },
+    "ui-light__icons.expui.breakpoints.breakpointexception": {
+      "light": "icons/ui-light/icons/expui/breakpoints/breakpointException.svg",
+      "dark": "icons/ui/icons/expui/breakpoints/breakpointException.svg"
+    },
+    "ui-light__icons.expui.run.mutebreakpoints": {
+      "light": "icons/ui-light/icons/expui/run/muteBreakpoints.svg",
+      "dark": "icons/ui/icons/expui/run/muteBreakpoints.svg"
+    },
+    "ui-light__icons.expui.run.viewbreakpoints": {
+      "light": "icons/ui-light/icons/expui/run/viewBreakpoints.svg",
+      "dark": "icons/ui/icons/expui/run/viewBreakpoints.svg"
+    },
+    "ui-light__icons.expui.actions.profilememory": {
+      "light": "icons/ui-light/icons/expui/actions/profileMemory.svg",
+      "dark": "icons/ui/icons/expui/actions/profileMemory.svg"
+    },
+    "ui-light__icons.expui.build.toggleofflinemode": {
+      "light": "icons/ui-light/icons/expui/build/toggleOfflineMode.svg",
+      "dark": "icons/ui/icons/expui/build/toggleOfflineMode.svg"
+    },
+    "ui-light__icons.expui.build.dependencyanalyzer": {
+      "light": "icons/ui-light/icons/expui/build/dependencyAnalyzer.svg",
+      "dark": "icons/ui/icons/expui/build/dependencyAnalyzer.svg"
+    },
+    "ui-light__icons.expui.build.rebuild": {
+      "light": "icons/ui-light/icons/expui/build/rebuild.svg",
+      "dark": "icons/ui/icons/expui/build/rebuild.svg"
+    },
+    "ui-light__icons.expui.general.runanything": {
+      "light": "icons/ui-light/icons/expui/general/runAnything.svg",
+      "dark": "icons/ui/icons/expui/general/runAnything.svg"
+    },
+    "ui-light__icons.expui.vcs.commit": {
+      "light": "icons/ui-light/icons/expui/vcs/commit.svg",
+      "dark": "icons/ui/icons/expui/vcs/commit.svg"
+    },
+    "ui-light__icons.expui.vcs.abort": {
+      "light": "icons/ui-light/icons/expui/vcs/abort.svg",
+      "dark": "icons/ui/icons/expui/vcs/abort.svg"
+    },
+    "ui-light__icons.expui.general.vcs": {
+      "light": "icons/ui-light/icons/expui/general/vcs.svg",
+      "dark": "icons/ui/icons/expui/general/vcs.svg"
+    },
+    "ui-light__icons.expui.vcs.update": {
+      "light": "icons/ui-light/icons/expui/vcs/update.svg",
+      "dark": "icons/ui/icons/expui/vcs/update.svg"
+    },
+    "ui-light__icons.expui.vcs.fetch": {
+      "light": "icons/ui-light/icons/expui/vcs/fetch.svg",
+      "dark": "icons/ui/icons/expui/vcs/fetch.svg"
+    },
+    "ui-light__icons.expui.vcs.merge": {
+      "light": "icons/ui-light/icons/expui/vcs/merge.svg",
+      "dark": "icons/ui/icons/expui/vcs/merge.svg"
+    },
+    "ui-light__icons.expui.vcs.changesupdate-12x12": {
+      "light": "icons/ui-light/icons/expui/vcs/changesUpdate@12x12.svg",
+      "dark": "icons/ui/icons/expui/vcs/changesUpdate@12x12.svg"
+    },
+    "ui-light__icons.expui.vcs.changespush-12x12": {
+      "light": "icons/ui-light/icons/expui/vcs/changesPush@12x12.svg",
+      "dark": "icons/ui/icons/expui/vcs/changesPush@12x12.svg"
+    },
+    "ui-light__icons.expui.vcs.diff": {
+      "light": "icons/ui-light/icons/expui/vcs/diff.svg",
+      "dark": "icons/ui/icons/expui/vcs/diff.svg"
+    },
+    "ui-light__icons.expui.vcs.revert": {
+      "light": "icons/ui-light/icons/expui/vcs/revert.svg",
+      "dark": "icons/ui/icons/expui/vcs/revert.svg"
+    },
+    "ui-light__icons.expui.vcs.patch": {
+      "light": "icons/ui-light/icons/expui/vcs/patch.svg",
+      "dark": "icons/ui/icons/expui/vcs/patch.svg"
+    },
+    "ui-light__icons.expui.vcs.cherrypick": {
+      "light": "icons/ui-light/icons/expui/vcs/cherryPick.svg",
+      "dark": "icons/ui/icons/expui/vcs/cherryPick.svg"
+    },
+    "ui-light__icons.expui.diff.applynotconflictsleft": {
+      "light": "icons/ui-light/icons/expui/diff/applyNotConflictsLeft.svg",
+      "dark": "icons/ui/icons/expui/diff/applyNotConflictsLeft.svg"
+    },
+    "ui-light__icons.expui.diff.applynotconflicts": {
+      "light": "icons/ui-light/icons/expui/diff/applyNotConflicts.svg",
+      "dark": "icons/ui/icons/expui/diff/applyNotConflicts.svg"
+    },
+    "ui-light__icons.expui.diff.applynotconflictsright": {
+      "light": "icons/ui-light/icons/expui/diff/applyNotConflictsRight.svg",
+      "dark": "icons/ui/icons/expui/diff/applyNotConflictsRight.svg"
+    },
+    "ui-light__icons.expui.diff.magicresolvetoolbar": {
+      "light": "icons/ui-light/icons/expui/diff/magicResolveToolbar.svg",
+      "dark": "icons/ui/icons/expui/diff/magicResolveToolbar.svg"
+    },
+    "ui-light__icons.expui.diff.revert-14x14": {
+      "light": "icons/ui-light/icons/expui/diff/revert@14x14.svg",
+      "dark": "icons/ui/icons/expui/diff/revert@14x14.svg"
+    },
+    "ui-light__icons.expui.vcs.shelve": {
+      "light": "icons/ui-light/icons/expui/vcs/shelve.svg",
+      "dark": "icons/ui/icons/expui/vcs/shelve.svg"
+    },
+    "ui-light__icons.expui.general.greencheckmark": {
+      "light": "icons/ui-light/icons/expui/general/greenCheckmark.svg",
+      "dark": "icons/ui/icons/expui/general/greenCheckmark.svg"
+    },
+    "ui-light__icons.expui.run.testerror": {
+      "light": "icons/ui-light/icons/expui/run/testError.svg",
+      "dark": "icons/ui/icons/expui/run/testError.svg"
+    },
+    "ui-light__icons.expui.run.testskipped": {
+      "light": "icons/ui-light/icons/expui/run/testSkipped.svg",
+      "dark": "icons/ui/icons/expui/run/testSkipped.svg"
+    },
+    "ui-light__icons.expui.status.failedinprogress": {
+      "light": "icons/ui-light/icons/expui/status/failedInProgress.svg",
+      "dark": "icons/ui/icons/expui/status/failedInProgress.svg"
+    }
   },
   "file": "file",
   "folder": "folder__folder",
@@ -17177,6 +17737,170 @@
       ]
     },
     {
+      "id": "light-ui",
+      "name": "UI icons on light themes",
+      "default": "darker",
+      "options": [
+        {
+          "id": "darker",
+          "name": "Darker shades",
+          "icon": "ui-light__icons.expui.general.morehorizontal",
+          "overrides": {
+            "toolwindow-project": "ui-light__icons.expui.toolwindows.project",
+            "toolwindow-structure": "ui-light__icons.expui.toolwindows.structure",
+            "toolwindow-bookmarks": "ui-light__icons.expui.toolwindows.bookmarks",
+            "toolwindow-git": "ui-light__icons.expui.toolwindows.vcs",
+            "toolwindow-debug": "ui-light__icons.expui.toolwindows.debug",
+            "toolwindow-services": "ui-light__icons.expui.toolwindows.services",
+            "toolwindow-inspection": "ui-light__icons.toolwindows.toolwindowinspection",
+            "toolwindow-duplicates": "ui-light__icons.expui.toolwindows.toolwindowduplicates",
+            "toolwindow-gradle": "ui-light__icons.expui.toolwindows.gradle",
+            "toolwindow-build": "ui-light__icons.expui.toolwindows.build",
+            "toolbar-expand": "ui-light__icons.expui.general.chevrondownlarge",
+            "chevron-up": "ui-light__icons.expui.general.chevronup",
+            "chevron-left": "ui-light__icons.expui.general.chevronleft",
+            "close": "ui-light__icons.expui.general.close",
+            "plus": "ui-light__icons.expui.general.add",
+            "minus": "ui-light__icons.expui.general.remove",
+            "more": "ui-light__icons.expui.general.morevertical",
+            "more-horizontal": "ui-light__icons.expui.general.morehorizontal",
+            "search": "ui-light__icons.expui.general.search",
+            "replace": "ui-light__icons.expui.actions.replace",
+            "regex": "ui-light__icons.expui.inline.regex",
+            "case": "ui-light__icons.expui.inline.matchcase",
+            "word": "ui-light__icons.expui.inline.exactwords",
+            "open-in-tool-window": "ui-light__icons.expui.general.openintoolwindow",
+            "preserve-case": "ui-light__icons.expui.inline.preservecase",
+            "new-line": "ui-light__icons.expui.inline.newline",
+            "search-history": "ui-light__icons.expui.inline.searchhistory",
+            "filter": "ui-light__icons.expui.general.filter",
+            "group-by": "ui-light__icons.actions.groupby",
+            "refresh": "ui-light__icons.expui.general.refresh",
+            "layout": "ui-light__icons.expui.general.layout",
+            "split": "ui-light__icons.expui.general.splitvertically",
+            "split-horizontal": "ui-light__icons.expui.general.splithorizontally",
+            "editor-only": "ui-light__icons.expui.general.editoronly",
+            "swap-panels": "ui-light__icons.expui.actions.swappanels",
+            "external-tools": "ui-light__icons.general.externaltools",
+            "editor-preview": "ui-light__icons.expui.general.editorpreview",
+            "preview-details": "ui-light__icons.expui.general.previewhorizontally",
+            "preview-only": "ui-light__icons.expui.general.previewonly",
+            "minimize": "ui-light__icons.expui.general.openintoolwindow",
+            "pin": "ui-light__icons.expui.general.pin",
+            "eye": "ui-light__icons.expui.general.show",
+            "show-read-access": "ui-light__icons.expui.actions.showreadaccess",
+            "show-import-statements": "ui-light__icons.expui.actions.showimportstatements",
+            "lock": "ui-light__icons.expui.general.locked",
+            "collapse-all": "ui-light__icons.expui.general.collapseall",
+            "expand-all": "ui-light__icons.expui.general.expandall",
+            "autoscroll-to-source": "ui-light__icons.expui.general.autoscrolltosource",
+            "autoscroll-from-source": "ui-light__icons.expui.general.autoscrollfromsource",
+            "sort": "ui-light__icons.expui.objectbrowser.sortalphabetically",
+            "paste": "ui-light__icons.expui.general.paste",
+            "cut": "ui-light__icons.expui.general.cut",
+            "trash": "ui-light__icons.expui.general.delete",
+            "edit": "ui-light__icons.expui.general.edit",
+            "arrow-left": "ui-light__icons.expui.general.left",
+            "arrow-right": "ui-light__icons.expui.general.right",
+            "arrow-up": "ui-light__icons.expui.general.up",
+            "arrow-down": "ui-light__icons.expui.general.down",
+            "scroll-to-end": "ui-light__icons.expui.general.scrolldown",
+            "undo": "ui-light__icons.expui.general.undo",
+            "redo": "ui-light__icons.expui.general.redo",
+            "list": "ui-light__icons.expui.general.listfiles",
+            "soft-wrap": "ui-light__icons.expui.general.softwrap",
+            "general-import": "ui-light__icons.expui.general.import",
+            "structure": "ui-light__icons.expui.toolwindows.structure",
+            "bookmark": "ui-light__icons.expui.bookmarks.bookmark",
+            "error": "ui-light__icons.expui.status.error",
+            "warning": "ui-light__icons.expui.status.warning",
+            "info": "ui-light__icons.expui.status.info",
+            "success": "ui-light__icons.expui.status.success",
+            "run": "ui-light__icons.expui.run.run",
+            "test-passed": "ui-light__icons.expui.run.testpassed",
+            "test-failed": "ui-light__icons.expui.run.testfailed",
+            "test-ignored": "ui-light__icons.expui.run.testignored",
+            "test-pending": "ui-light__icons.expui.run.testnotrunyet",
+            "test-show-passed": "ui-light__icons.expui.run.showpassed",
+            "test-show-ignored": "ui-light__icons.expui.run.showignored",
+            "test-sort": "ui-light__icons.expui.runconfigurations.sortbyduration",
+            "debug": "ui-light__icons.expui.run.debug",
+            "profile": "ui-light__icons.expui.run.profile",
+            "toolwindow-profiler": "ui-light__icons.expui.toolwindows.profiler",
+            "gutter-navigate": "ui-light__icons.expui.general.autoscrolltosource",
+            "gutter-run": "ui-light__icons.expui.gutter.run",
+            "gutter-run-all": "ui-light__icons.expui.actions.runall",
+            "gutter-run-passed": "ui-light__icons.expui.gutter.runsuccess",
+            "gutter-run-failed": "ui-light__icons.expui.gutter.runerror",
+            "gutter-implemented": "ui-light__icons.expui.gutter.implementedmethod",
+            "gutter-implementing": "ui-light__icons.expui.gutter.implementingmethod",
+            "gutter-overridden": "ui-light__icons.expui.gutter.overridenmethod",
+            "gutter-overriding": "ui-light__icons.expui.gutter.overridingmethod",
+            "gutter-recursive": "ui-light__icons.expui.gutter.recursivemethod",
+            "gutter-lambda": "ui-light__icons.expui.gutter.implementingfunctionalinterface",
+            "gutter-javadoc-read": "ui-light__icons.expui.gutter.javadocread",
+            "gutter-javadoc-edit": "ui-light__icons.expui.gutter.javadocedit",
+            "stop": "ui-light__icons.expui.run.stop",
+            "rerun-automatically": "ui-light__icons.expui.actions.rerunautomatically",
+            "rerun-filled": "ui-light__icons.expui.run.rerun_stroke",
+            "restart-debug": "ui-light__icons.expui.run.restartdebug",
+            "restart-debug-filled": "ui-light__icons.expui.run.restartdebug_stroke",
+            "stop-filled": "ui-light__icons.expui.run.stop_stroke",
+            "resume": "ui-light__icons.expui.run.resume",
+            "pause": "ui-light__icons.expui.run.pause",
+            "step-out": "ui-light__icons.expui.run.stepout",
+            "run-to-cursor": "ui-light__icons.expui.run.runtocursor",
+            "show-execution-point": "ui-light__icons.expui.run.showcurrentframe",
+            "reset-frame": "ui-light__icons.expui.run.restartframe",
+            "attach-to-process": "ui-light__icons.expui.run.attachtoprocess",
+            "evaluate-expression": "ui-light__icons.expui.run.evaluateexpression",
+            "breakpoint": "ui-light__icons.expui.breakpoints.breakpoint",
+            "breakpoint-disabled": "ui-light__icons.expui.breakpoints.breakpointdisabled",
+            "breakpoint-muted": "ui-light__icons.expui.breakpoints.breakpointmuted",
+            "breakpoint-method": "ui-light__icons.expui.breakpoints.breakpointmethod",
+            "breakpoint-field": "ui-light__icons.expui.breakpoints.breakpointfield",
+            "breakpoint-exception": "ui-light__icons.expui.breakpoints.breakpointexception",
+            "mute-breakpoint": "ui-light__icons.expui.run.mutebreakpoints",
+            "view-breakpoints": "ui-light__icons.expui.run.viewbreakpoints",
+            "heap-snapshot": "ui-light__icons.expui.actions.profilememory",
+            "build-offline": "ui-light__icons.expui.build.toggleofflinemode",
+            "build-dependencies": "ui-light__icons.expui.build.dependencyanalyzer",
+            "build-rebuild": "ui-light__icons.expui.build.rebuild",
+            "skip-tests": "ui-light__icons.expui.run.showignored",
+            "run-anything": "ui-light__icons.expui.general.runanything",
+            "commit": "ui-light__icons.expui.vcs.commit",
+            "vcs-abort": "ui-light__icons.expui.vcs.abort",
+            "branch": "ui-light__icons.expui.general.vcs",
+            "git-pull": "ui-light__icons.expui.vcs.update",
+            "git-fetch": "ui-light__icons.expui.vcs.fetch",
+            "git-merge": "ui-light__icons.expui.vcs.merge",
+            "vcs-incoming": "ui-light__icons.expui.vcs.changesupdate-12x12",
+            "vcs-outgoing": "ui-light__icons.expui.vcs.changespush-12x12",
+            "diff": "ui-light__icons.expui.vcs.diff",
+            "revert": "ui-light__icons.expui.vcs.revert",
+            "patch": "ui-light__icons.expui.vcs.patch",
+            "cherry-pick": "ui-light__icons.expui.vcs.cherrypick",
+            "diff-apply-left": "ui-light__icons.expui.diff.applynotconflictsleft",
+            "diff-apply-all": "ui-light__icons.expui.diff.applynotconflicts",
+            "diff-apply-right": "ui-light__icons.expui.diff.applynotconflictsright",
+            "diff-magic-toolbar": "ui-light__icons.expui.diff.magicresolvetoolbar",
+            "diff-revert": "ui-light__icons.expui.diff.revert-14x14",
+            "shelve": "ui-light__icons.expui.vcs.shelve",
+            "green-checkmark": "ui-light__icons.expui.general.greencheckmark",
+            "ci-pending": "ui-light__icons.expui.run.testnotrunyet",
+            "ci-failed": "ui-light__icons.expui.run.testerror",
+            "ci-skipped": "ui-light__icons.expui.run.testskipped",
+            "ci-failed-in-progress": "ui-light__icons.expui.status.failedinprogress"
+          }
+        },
+        {
+          "id": "original",
+          "name": "Atom Material colours",
+          "icon": "ui__icons.expui.general.morehorizontal"
+        }
+      ]
+    },
+    {
       "id": "angular",
       "name": "Angular",
       "default": "angular",
@@ -17281,6 +18005,12 @@
           "option": "monochrome",
           "label": "Monochrome icons",
           "default": "#546E7A"
+        },
+        {
+          "option": "choice",
+          "choice": "light-ui",
+          "presentation": "radio",
+          "hint": "Bright tool window, toolbar and run icons in darker shades so they stay readable on light themes. Dark themes are unchanged."
         }
       ]
     },
